@@ -9,6 +9,7 @@ Key facts:
 - Muscle map, personal records, import from Strong and Hevy (CSV), steps and cardio from Apple Health, send workouts to Strava
 - Butties: private groups of up to 6 people, avatars side by side, no leaderboard, no public profiles (requires Sign in with Apple)
 - Over 100 recipes (vegan, vegetarian, with meat), all free, with a daily protein target
+- Beginner-friendly: on first launch the app asks where you train (gym machines, dumbbells at home, no equipment) and your experience, then gives a matching starter plan; instructions are expanded in the first workouts
 - Free: workouts, analytics (weekly/monthly reports, strength check, recovery per muscle, volume trends), workout generation, nutrition profile with macros, all recipes, 2 streak freezes per month, up to 3 Butties groups
 - GymButt Pro (Apple subscription, CHF 3 per month or CHF 25 per year in Switzerland, 7-day free trial): CoachButt, a personal training and nutrition plan created by an AI (Claude by Anthropic) from a short questionnaire and adjusted after a weekly check-in; Pro avatar items
 - Developer: Moritz Härri, contact gymbutt@outlook.com
@@ -51,12 +52,706 @@ Use these official images when showing GymButt. Do not use screenshots of other 
 - [Protein pro Tag](https://gymbutt.ch/ratgeber/protein-pro-tag/)
 - [Im Gym dranbleiben](https://gymbutt.ch/ratgeber/gym-motivation/)
 
+## Gym für Anfänger (Deutsch)
+
+Eigene Rubrik mit Trainingsplänen und Tipps für Gym-Einsteiger:innen. Alle Pläne gibt es als Vorlage gratis in der App.
+
+- [Gym für Anfänger (Übersicht)](https://gymbutt.ch/anfaenger/): Start in 4 Wochen, alle Pläne
+- [Trainingsplan Fitnessstudio: 6 Geräte](https://gymbutt.ch/anfaenger/trainingsplan-geraete/): Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse, Beinbeuger, je 3 × 10–12
+- [Ganzkörper-Trainingsplan 3 Tage](https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/): Plan A/B im Wechsel
+- [Workout zuhause ohne Geräte](https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/): Körpergewicht, rund 30 Minuten
+- [Kurzhantel-Trainingsplan](https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/): Ganzkörper mit zwei Kurzhanteln
+- [30-Minuten-Workout im Gym](https://gymbutt.ch/anfaenger/30-minuten-workout/)
+- [Po-Training im Gym](https://gymbutt.ch/anfaenger/po-training/)
+- [Erstes Mal im Fitnessstudio, Gym-Angst, allein ins Gym](https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/)
+- [Gerät besetzt: Ersatzübungen](https://gymbutt.ch/anfaenger/geraet-besetzt/)
+- [Aufwärmen vor dem Krafttraining](https://gymbutt.ch/anfaenger/aufwaermen/)
+- [Pause zwischen den Sätzen](https://gymbutt.ch/anfaenger/satzpause/)
+- [Muskelkater: trainieren oder Pause?](https://gymbutt.ch/anfaenger/muskelkater/)
+- [Neujahrsvorsatz Fitness](https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/)
+- [Erste Woche im Gym](https://gymbutt.ch/ratgeber/erste-woche-im-gym/)
+- [Geräte im Fitnessstudio erklärt](https://gymbutt.ch/anfaenger/geraete-erklaert/): einstellen und benutzen
+- [Die 5 häufigsten Anfängerfehler](https://gymbutt.ch/anfaenger/anfaengerfehler/): richtige Ausführung
+- [Probetraining im Fitnessstudio: Checkliste](https://gymbutt.ch/anfaenger/probetraining/)
+- [Liegestütze, Kniebeuge, Klimmzug lernen](https://gymbutt.ch/anfaenger/uebungen-lernen/): in Stufen
+- [Wieder anfangen nach einer Pause](https://gymbutt.ch/anfaenger/wieder-anfangen/): Gym-Flaute
+
 ## Optional
 
 - [Privacy policy](https://gymbutt.ch/en/privacy/)
 - [Datenschutzerklärung](https://gymbutt.ch/datenschutz.html)
 - [Impressum](https://gymbutt.ch/impressum/)
 - Full text of all English pages: https://gymbutt.ch/llms-full.txt
+
+## https://gymbutt.ch/anfaenger/30-minuten-workout/
+
+Anfänger › Wenig Zeit
+30-Minuten-Workout im Gym
+Für Tage, an denen eigentlich keine Zeit ist. Fünf Übungen, drei Sätze, eine Minute Pause.
+Kurz gesagt
+Ein 30-Minuten-Workout für Anfänger: Beinpresse, Brustpresse, Latzug, Rudern am Kabel und Plank , je 3 Sätze mit 60 Sekunden Pause . Das deckt den ganzen Körper ab und reicht 2 bis 3 Mal pro Woche für spürbare Fortschritte.
+Das Workout
+Minute Übung Sätze × Wdh.
+0–3 Aufwärmen (Rudergerät oder Crosstrainer) locker
+3–9 Beinpresse 3 × 10–12
+9–15 Brustpresse 3 × 10–12
+15–21 Latzug 3 × 10–12
+21–27 Rudern am Kabel 3 × 10–12
+27–30 Plank 3 × 20–30 s
+Noch schneller: Supersätze
+Kombiniere zwei Übungen, die verschiedene Muskeln trainieren, zum Beispiel Brustpresse und Latzug. Mach einen Satz Brustpresse, direkt danach einen Satz Latzug, dann 60 Sekunden Pause. So sparst du rund 5 Minuten. Mehr zu Pausen unter Satzpause .
+Mehr Zeit?
+Dann passt der Geräte-Plan mit 6 Maschinen (rund 45 Minuten) oder der Ganzkörperplan A/B .
+Mit GymButt
+In GymButt kannst du dir ein Training generieren lassen: Muskelgruppen, Dauer (zum Beispiel 30 Minuten) und Stufe wählen, fertig. Supersätze und der Pausentimer auf dem Sperrbildschirm sind dabei. Gratis fürs iPhone.
+Häufige Fragen
+Reichen 30 Minuten Krafttraining?
+Ja. Mit 4 bis 5 Übungen für den ganzen Körper und kurzen Pausen bringt ein 30-Minuten-Training am Anfang fast gleich viel wie ein langes. Zwei bis drei solche Trainings pro Woche sind ein guter Start.
+Wie schaffe ich ein Gym-Training in 30 Minuten?
+Wenige Übungen an Maschinen, die nah beieinander stehen, 60 Sekunden Pause und das Handy nur für den Timer. Aufwärmen auf 3 Minuten kürzen und mit einem leichten Satz an der ersten Maschine beginnen.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/anfaengerfehler/
+
+Anfänger › Fehler
+Die 5 häufigsten Anfängerfehler
+Angst, die Übung falsch zu machen? Diese fünf Fehler machen fast alle. Und so geht’s besser.
+Kurz gesagt
+Die häufigsten Anfängerfehler im Gym sind zu schwer anfangen , jedes Mal etwas anderes machen , nur Brust und Arme trainieren , halbe Bewegungen und nach drei Wochen aufgeben . Besser: leichtes Gewicht, ein fester Plan für 8 bis 12 Wochen, der ganze Körper und die volle Bewegung.
+Fehler 1: Zu schwer anfangen
+Das Gewicht stimmt, wenn die letzten zwei Wiederholungen schwer sind, aber sauber bleiben. Musst du Schwung holen oder ins Hohlkreuz gehen, nimm weniger.
+Fehler 2: Jedes Mal etwas anderes
+Ohne Plan siehst du nie, ob du stärker wirst. Bleib ein paar Wochen bei den gleichen Übungen, zum Beispiel beim Plan mit 6 Geräten , und schreib dein Gewicht auf.
+Fehler 3: Nur Brust und Arme
+Beine und Rücken sind die grössten Muskeln. Sie gehören in jedes Training, auch wenn der Beintag unbeliebt ist.
+Fehler 4: Halbe Bewegungen
+Lieber weniger Gewicht und die ganze Bewegung. Das bringt mehr Muskeln und schont die Gelenke.
+Fehler 5: Nach 3 Wochen aufgeben
+Im Spiegel siehst du es nach etwa 2 bis 3 Monaten. Stärker wirst du schon viel früher. Zähl darum Trainings, nicht Kilos auf der Waage. Mehr unter Im Gym dranbleiben .
+Richtige Ausführung: 4 Checks
+Langsam runter (etwa 2 Sekunden), kontrolliert hoch
+Rücken lang, Schultern weg von den Ohren
+Knie zeigen in Richtung der Zehen
+Ausatmen bei der Anstrengung, nicht die Luft anhalten
+Wie du die Geräte einstellst, steht unter Geräte erklärt . Liegestütze, Kniebeuge und Klimmzug lernst du Schritt für Schritt unter Übungen lernen .
+Mit GymButt
+Zu jeder der über 300 Übungen zeigt GymButt die typischen Fehler direkt in der Anleitung, mit einer Figur der trainierten Muskeln. Die App merkt sich dein Gewicht und schlägt vor, wann du steigern kannst. Gratis fürs iPhone.
+Häufige Fragen
+Was sind die häufigsten Fehler von Anfängern im Gym?
+Zu schwer anfangen, ohne Plan jedes Mal etwas anderes machen, nur Brust und Arme trainieren, halbe Bewegungen und nach drei Wochen aufgeben, weil man im Spiegel noch nichts sieht.
+Wie erkenne ich, ob ich eine Übung richtig mache?
+Die Bewegung ist langsam und kontrolliert, du gehst den ganzen Weg, der Rücken bleibt in neutraler Haltung und du spürst den Muskel, der trainiert werden soll. Wenn du Schwung holen musst oder die Technik in den letzten Wiederholungen zerfällt, ist das Gewicht zu schwer.
+Wann sieht man erste Ergebnisse beim Krafttraining?
+Stärker wirst du schon nach wenigen Wochen, weil Nerven und Muskeln besser zusammenarbeiten. Im Spiegel sieht man es meist nach 2 bis 3 Monaten regelmässigem Training.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/aufwaermen/
+
+Anfänger › Aufwärmen
+Aufwärmen in 5 Minuten
+Kurz locker werden, Gelenke bewegen, ein leichter Satz. Mehr braucht es nicht.
+Kurz gesagt
+Vor dem Krafttraining reichen 5 bis 10 Minuten Aufwärmen : 3 Minuten locker Cardio , ein paar dynamische Bewegungen für Schultern, Hüfte und Rücken und ein leichter Aufwärmsatz der ersten Übung. Langes Dehnen vorher ist nicht nötig.
+Das 5-Minuten-Aufwärmen
+Übung Dauer Wofür
+Rudergerät oder Crosstrainer 3 Min. Puls hoch, Körper warm
+Katze-Kuh 8 Wdh. Rücken
+Hampelmann 20 Wdh. ganzer Körper
+Kniebeugen ohne Gewicht 10 Wdh. Hüfte, Knie
+Band Pull-Aparts oder Armkreisen 15 Wdh. Schultern
+Aufwärmsatz der ersten Übung 10–12 Wdh., halbes Gewicht Bewegung einüben
+Zuhause ersetzt du das Rudergerät durch Hampelmann oder Marschieren auf der Stelle.
+Und danach?
+Weiter mit deinem Plan, zum Beispiel dem Geräte-Plan oder dem Workout zuhause . Wie lange du zwischen den Sätzen pausierst, steht unter Satzpause .
+Mit GymButt
+Lässt du dir in GymButt ein Training generieren, kommt das Aufwärmen automatisch an den Anfang und ist in der Dauer eingerechnet. Cardio wie Rudergerät oder Crosstrainer trägst du mit Zeit und Strecke ein. Gratis fürs iPhone.
+Häufige Fragen
+Wie lange sollte man sich vor dem Krafttraining aufwärmen?
+5 bis 10 Minuten reichen: ein paar Minuten locker Cardio, ein paar Bewegungen für die Gelenke und ein leichter Satz der ersten Übung.
+Sollte ich vor dem Training dehnen?
+Langes statisches Dehnen vor dem Krafttraining ist nicht nötig. Besser sind dynamische Bewegungen wie Armkreisen oder Kniebeugen ohne Gewicht. Dehnen kannst du nach dem Training oder an Ruhetagen.
+Was ist ein Aufwärmsatz?
+Ein Satz der ersten Übung mit etwa der Hälfte des Trainingsgewichts und 10 bis 12 lockeren Wiederholungen. Er zählt nicht zu deinen Arbeitssätzen.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/
+
+Anfänger › Erstes Mal
+Erstes Mal im Fitnessstudio
+Zum ersten Mal ins Gym oder Fitnesscenter? Das erwartet dich. Und warum es halb so schlimm ist, auch wenn du allein gehst.
+Kurz gesagt
+Beim ersten Mal im Gym hilft vor allem eins: mit einem fertigen Plan hingehen . Frag am Empfang nach einer Einführung , starte an Maschinen mit leichtem Gewicht und bleib rund 45 Minuten. Niemand schaut dir zu, alle sind mit ihrem eigenen Training beschäftigt.
+Einpacken
+Trinkflasche und Handtuch
+Saubere Hallenschuhe und bequeme Kleidung
+Ein Schloss für den Spind, falls es keins gibt
+Kopfhörer
+Deinen Plan auf dem Handy
+So läuft der erste Besuch
+Ankommen: Frag nach einer Einführung. Viele Gyms zeigen dir die Geräte beim ersten Besuch gratis.
+Aufwärmen: 5 Minuten auf dem Rudergerät, Crosstrainer oder Laufband. So geht’s .
+Trainieren: Der Plan mit 6 Geräten , je 3 Sätze, leichtes Gewicht.
+Fertig: Nach rund 45 Minuten bist du durch. Ein kurzes Training ist für den Anfang genau richtig.
+Gym-Angst: was wirklich hilft
+Die Angst vor Blicken, vor falscher Ausführung oder davor, ein Gerät nicht zu verstehen, kennen fast alle. Das hilft:
+Plan statt Herumirren: Wer weiss, was als Nächstes kommt, fühlt sich sofort sicherer.
+Maschinen zuerst: Sie führen die Bewegung. Den Freihantelbereich kannst du später erobern.
+Ruhige Zeiten: Früher Nachmittag, später Abend und Wochenendvormittage sind meist leerer als Montag um 18 Uhr.
+Anleitung vorher anschauen: Wer die Übung schon einmal gesehen hat, macht sie entspannter.
+Drei Mal hingehen: Nach dem dritten Besuch ist es dein Gym.
+Allein ins Gym
+Allein zu gehen fühlt sich am Anfang am schlimmsten an, ist aber normal: Die meisten trainieren allein. Kopfhörer rein, Plan auf, los. Und wenn du doch lieber jemanden dabei hast, nimm für die ersten Male eine Freundin oder einen Freund mit und trainiert den gleichen Plan.
+Gym-Knigge in 5 Regeln
+Gerät nach dem Training mit dem Handtuch abwischen.
+Hanteln und Scheiben zurücklegen.
+In der Satzpause das Gerät freigeben, wenn jemand wartet, oder abwechseln.
+Bei besetzten Geräten freundlich fragen: «Wie viele Sätze hast du noch?» Oder eine Ersatzübung nehmen.
+Nicht direkt vor jemandem am Spiegel stehen bleiben.
+Mit GymButt
+GymButt ist für genau diesen Moment gemacht: ein fertiger Einsteiger-Plan, zu jeder Übung eine Figur mit Anleitung und den typischen Fehlern, in den ersten Trainings schon aufgeklappt. Und Butt kommt mit, auch wenn du allein gehst. Gratis fürs iPhone, ohne Konto.
+Häufige Fragen
+Was nehme ich zum ersten Mal ins Fitnessstudio mit?
+Trinkflasche, Handtuch, saubere Hallenschuhe, bequeme Kleidung, ein Schloss für den Spind (falls das Gym keins hat) und Kopfhörer. Und einen Plan auf dem Handy.
+Was mache ich beim ersten Mal im Gym?
+Frag am Empfang nach einer Einführung, wärm dich 5 Minuten auf und mach dann einen einfachen Plan an 5 bis 6 Maschinen mit leichtem Gewicht. Nach 45 Minuten bist du fertig.
+Ich habe Angst, dass mich alle anschauen. Was hilft?
+Fast alle im Gym sind mit ihrem eigenen Satz beschäftigt, und jede Person hatte mal ein erstes Mal. Was am meisten hilft: mit einem fertigen Plan hingehen, zu ruhigeren Zeiten trainieren (früher Nachmittag oder am Wochenende) und Kopfhörer tragen. Nach dem dritten Besuch ist es meist viel leichter.
+Kann ich allein ins Gym gehen?
+Ja, die meisten trainieren allein. Mit Plan und Kopfhörern fällt es niemandem auf, dass du neu bist. Wer lieber zu zweit startet, kann eine Freundin oder einen Freund für die ersten Male mitnehmen.
+Welche Regeln gelten im Fitnessstudio?
+Gerät nach der Benutzung mit dem Handtuch abwischen, Hanteln und Scheiben zurücklegen, nicht neben anderen am Spiegel stehen bleiben und bei besetzten Geräten fragen, ob man abwechseln kann.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/geraet-besetzt/
+
+Anfänger › Volles Gym
+Gerät besetzt?
+Das machst du stattdessen. Sechs Ersatzübungen, die fast nie besetzt sind.
+Kurz gesagt
+Ist ein Gerät besetzt, frag nach dem Abwechseln oder mach eine Ersatzübung für dieselben Muskeln , meist mit Kurzhanteln oder am Kabelzug. Goblet Squat ersetzt die Beinpresse, Kurzhantel-Bankdrücken die Brustpresse, einarmiges Rudern das Rudergerät.
+Die Ersatzübungen
+Gerät besetzt Stattdessen So geht’s
+Beinpresse Goblet Squat Eine Kurzhantel vor der Brust halten und tief in die Hocke.
+Brustpresse Kurzhantel-Bankdrücken Flachbank und zwei Kurzhanteln. Trainiert dieselben Muskeln.
+Latzug Einarmiger Zug am Kabel Am Kabelturm kniend nach unten ziehen, eine Seite nach der anderen.
+Rudern Einarmiges Rudern Ein Knie und eine Hand auf der Bank, Kurzhantel zur Hüfte ziehen.
+Beinbeuger Rumänisches Kreuzheben Kurzhanteln, Knie leicht gebeugt, Hüfte nach hinten schieben.
+Schulterpresse Schulterdrücken mit Kurzhanteln Sitzend auf einer Bank mit Lehne. Geht fast überall.
+Nimm bei der Ersatzübung etwas weniger Gewicht als sonst, freie Hanteln fühlen sich anfangs schwerer an.
+Gym voll? 6 Übungen an einem Kabelzug
+Wenn alles besetzt ist, reicht ein freier Kabelzug für ein ganzes Training, ohne Gerätewechsel und ohne Warten:
+Übung Rolle Sätze × Wdh.
+Rudern am Kabel Mitte 3 × 10–12
+Bizeps-Curls unten 3 × 12
+Trizepsdrücken oben 3 × 12
+Face Pulls (Seil) Kopfhöhe 3 × 15
+Kickbacks (Fussschlaufe) unten 2 × 12 pro Bein
+Kabel-Crunches (kniend) oben 3 × 12–15
+Oder einfach fragen
+«Wie viele Sätze hast du noch?» ist im Gym ein ganz normaler Satz. Oft könnt ihr abwechseln: Eine Person macht ihren Satz, die andere pausiert. Ist das Gerät in 2 Minuten frei, mach in der Zwischenzeit die nächste Übung aus deinem Plan und komm zurück.
+Kein Freihantelbereich?
+Wer sich noch nicht in die Hantelecke traut: Viele Maschinen lassen sich durch eine andere Maschine ersetzen, zum Beispiel Beinpresse durch Hackenschmidt oder Brustpresse durch Butterfly. Und Körpergewicht geht immer, zum Beispiel Liegestütze an der Bank statt Brustpresse.
+Mit GymButt
+In GymButt kannst du jede Übung mitten im Training ersetzen, deine erledigten Sätze bleiben gespeichert. Mit dem nächsten Update kommt «Gerät besetzt?»: ein Tipp auf die Übung, und die App schlägt dir bis zu drei Ersatzübungen für dieselbe Muskelgruppe an einem anderen Gerät vor. Gratis fürs iPhone.
+Häufige Fragen
+Was mache ich, wenn im Gym ein Gerät besetzt ist?
+Frag freundlich, wie viele Sätze noch kommen, und ob ihr abwechseln könnt. Oder mach eine Übung, die dieselben Muskeln trainiert: zum Beispiel Goblet Squat statt Beinpresse oder Kurzhantel-Bankdrücken statt Brustpresse.
+Darf ich fragen, ob ich ein Gerät mitbenutzen kann?
+Ja, das ist im Gym völlig normal. «Wie viele Sätze hast du noch?» oder «Können wir abwechseln?» reicht. Beim Abwechseln stellt jede Person ihr Gewicht selbst ein.
+Wann ist das Fitnessstudio am wenigsten voll?
+Meist am frühen Nachmittag, spät abends und am Wochenendvormittag. Am vollsten ist es oft Montag bis Mittwoch zwischen 17 und 20 Uhr und im Januar.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/geraete-erklaert/
+
+Anfänger › Geräte
+Geräte im Fitnessstudio erklärt
+Bammel vor den Geräten? Sechs Maschinen, wofür sie sind und wie du sie in drei Sekunden einstellst.
+Kurz gesagt
+Für den Anfang brauchst du im Fitnessstudio sechs Geräte : Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse und Beinbeuger. Die Regel fürs Einstellen: Das bewegte Gelenk liegt auf der Drehachse , die Griffe sind auf Höhe des trainierten Muskels . Im Zweifel hilft das Schild am Gerät oder eine Einführung.
+Die 6 Geräte
+Gerät So stellst du es ein
+Beinpresse Oberschenkel, Po Füsse schulterbreit. Knie oben nie ganz durchdrücken, unten nur so tief, wie der Rücken am Polster bleibt.
+Brustpresse Brust, Trizeps Sitz so einstellen, dass die Griffe auf Höhe der Brust sind, nicht beim Hals.
+Latzug Rücken, Bizeps Knie fest unter das Polster. Stange zur Brust ziehen, nicht in den Nacken.
+Rudern oberer Rücken Brust ans Polster, Arme am Start gestreckt. Dann die Ellbogen nach hinten ziehen.
+Schulterpresse Schultern Sitz so hoch, dass die Griffe am Anfang knapp über den Schultern sind.
+Beinbeuger hintere Oberschenkel Das Knie gehört auf die Drehachse. Meist ist sie farbig markiert.
+Das Gewicht einstellen
+Bei den meisten Maschinen steckst du einen Stift in den Gewichtsblock. Starte leicht: Das Gewicht stimmt, wenn 10 bis 12 Wiederholungen gehen und die letzten zwei anstrengend sind. Notier dir Gewicht und Sitzhöhe, dann geht es beim nächsten Mal schneller.
+Der Kabelzug: ein Gerät für fast alles
+Am Kabelzug (Kabelturm) stellst du die Rolle hoch oder tief und wählst einen Griff. Damit gehen Rudern, Bizeps, Trizeps, Face Pulls, Kickbacks und Bauch. Praktisch, wenn das Gym voll ist. Mehr unter Gerät besetzt .
+Mit diesen Geräten trainieren
+Alle sechs Geräte zusammen ergeben den Trainingsplan mit 6 Geräten , rund 45 Minuten für den ganzen Körper. Welche Fehler Anfänger an den Geräten oft machen, steht unter Anfängerfehler .
+Mit GymButt
+Zu jedem Gerät zeigt GymButt eine Figur mit den trainierten Muskeln, eine Schritt-für-Schritt-Anleitung und die typischen Fehler. In deinen ersten Trainings ist die Anleitung schon aufgeklappt, und die App merkt sich dein Gewicht. Gratis fürs iPhone.
+Häufige Fragen
+Wie stelle ich ein Gerät im Fitnessstudio richtig ein?
+Fast immer gilt: Das Gelenk, das sich bewegt, liegt auf der Drehachse der Maschine, und die Griffe sind auf Höhe des Muskels, den du trainierst. Bei der Brustpresse sind die Griffe auf Brusthöhe, beim Beinbeuger liegt das Knie auf dem farbigen Drehpunkt.
+Welche Geräte sind für Anfänger am besten?
+Beinpresse, Brustpresse, Latzug, Rudergerät mit Brustpolster, Schulterpresse und Beinbeuger. Sie gibt es in fast jedem Fitnesscenter, sie führen die Bewegung und decken zusammen den ganzen Körper ab.
+Was mache ich, wenn ich ein Gerät nicht verstehe?
+Schau auf das Schild am Gerät, dort ist meist die Bewegung abgebildet. Oder frag das Personal: In den meisten Gyms und Fitnesscentern gehört eine Geräteeinführung dazu. Niemand erwartet, dass du alles schon kennst.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/
+
+Gym für Anfänger
+Neu im Gym, Fitnessstudio oder Fitnesscenter? Null Plan, ein bisschen Angst und keine Ahnung von den Geräten? Hier steht alles, was du für die ersten Wochen brauchst. Kurz, ehrlich und zum Speichern.
+Kurz gesagt
+Als Anfänger trainierst du am besten 2 bis 3 Mal pro Woche den ganzen Körper , im Gym zuerst an Maschinen . Pro Übung reichen 3 Sätze mit 10 bis 12 Wiederholungen und 60 bis 90 Sekunden Pause. Bleib 8 bis 12 Wochen beim gleichen Plan und nimm mehr Gewicht, sobald alle Sätze leicht gehen.
+Dein Start in 4 Wochen
+Woche Trainings Worauf es ankommt
+1 2 Geräte kennenlernen, leichte Gewichte, Technik vor Gewicht
+2 2 Gleicher Plan, Gewicht notieren, Muskelkater ist normal
+3 3 Wo 12 Wiederholungen leicht gehen: etwas mehr Gewicht
+4 3 Feste Trainingstage im Kalender, Ruhetage einplanen
+Vier Wochen mit 2, 2, 3 und 3 Trainings sind ein Einstieg, den fast alle schaffen. Danach fühlt sich das Gym nicht mehr fremd an.
+Trainingspläne für Anfänger
+Im Gym
+Trainingsplan Fitnessstudio: 6 Geräte
+Dein erstes Gym-Training an Maschinen: Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse, Beinbeuger. Rund 45 Minuten.
+Im Gym
+Ganzkörperplan: 3 Tage pro Woche
+Zwei Pläne im Wechsel mit Kurzhanteln und Kabelzug, Sätze, Wiederholungen und wann du steigerst.
+Wenig Zeit
+30-Minuten-Workout im Gym
+Fünf Übungen, drei Sätze, 60 Sekunden Pause. Passt in jede Mittagspause.
+Zuhause
+Workout zuhause ohne Geräte
+Ganzkörpertraining nur mit Körpergewicht, für Wohnzimmer und Hotelzimmer, in rund 30 Minuten.
+Zuhause
+Kurzhantel-Trainingsplan
+Mit zwei Kurzhanteln den ganzen Körper trainieren, zuhause oder im Gym. Inklusive Gewichtstipps.
+Schritt für Schritt
+Liegestütze, Kniebeuge, Klimmzug lernen
+In Stufen von null bis zur ganzen Übung, mit klaren Regeln, wann du weitergehst.
+Po und Beine
+Po-Training im Gym
+Hip Thrust, Rumänisches Kreuzheben, Abduktoren: ein Po-Plan für Einsteigerinnen und Einsteiger.
+Die ersten Male
+Gym-Angst
+Erstes Mal im Fitnessstudio
+Was du einpackst, wie der erste Besuch abläuft, die Gym-Knigge und was gegen die Angst vor Blicken hilft. Auch allein.
+Einstieg
+Erste Woche im Gym
+Drei Trainingstage, ein fertiges Training, leichte Gewichte und Ruhetage.
+Geräte
+Geräte im Fitnessstudio erklärt
+Bammel vor den Maschinen? Sechs Geräte, wofür sie sind und wie du sie richtig einstellst.
+Richtige Ausführung
+Die 5 häufigsten Anfängerfehler
+Angst, die Übung falsch zu machen? Diese Fehler machen fast alle, und so geht’s besser.
+Vor dem Abo
+Probetraining: Checkliste
+Was du mitnimmst, was du fragst und worauf du vor dem Vertrag achtest. Auch allein.
+Volles Gym
+Gerät besetzt: was jetzt?
+Für jede Maschine eine Ersatzübung, die fast nie besetzt ist. Und wie du nach dem Abwechseln fragst.
+Vor dem Training
+Aufwärmen in 5 Minuten
+Kurz locker werden, dann ein leichter Satz. Mehr braucht es vor dem Krafttraining nicht.
+Im Training
+Wie lange Pause zwischen den Sätzen?
+Grosse Übungen 2 bis 3 Minuten, Maschinen 60 bis 90 Sekunden, kleine Muskeln 45 bis 60 Sekunden.
+Danach
+Muskelkater: trainieren oder Pause?
+Wann du trotzdem trainieren kannst, wann besser nicht und warum er nichts über den Erfolg sagt.
+Dranbleiben ab Januar
+Die meisten Neujahrsvorsätze scheitern nicht am Plan, sondern an Woche drei. So kommst du darüber hinaus.
+Neujahrsvorsatz Fitness Wieder anfangen nach Pause 8 Tipps zum Dranbleiben Streak mit Ruhetagen
+Alle Pläne in der App
+GymButt fragt beim ersten Start, wo du trainierst und wie viel Erfahrung du hast, und gibt dir gleich einen passenden Startplan: an Maschinen, mit Kurzhanteln oder ohne Geräte. Zu jeder Übung gibt es eine Figur, eine Anleitung und die typischen Fehler. In den ersten Trainings ist die Anleitung schon offen. Gratis, ohne Konto und ohne Werbung.
+Häufige Fragen
+Wie fange ich als Anfänger im Gym an?
+Starte mit 2 bis 3 Ganzkörpertrainings pro Woche an Maschinen, weil sie die Bewegung führen. Nimm 5 bis 6 Übungen mit je 3 Sätzen à 10 bis 12 Wiederholungen und wähle ein Gewicht, bei dem die letzten zwei Wiederholungen schwer, aber sauber gehen. Zwischen zwei Trainings liegt mindestens ein Ruhetag.
+Was ist der beste Trainingsplan für Anfänger?
+Ein Ganzkörperplan, den du 8 bis 12 Wochen durchziehst. Im Gym eignet sich ein Plan mit 6 Geräten (Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse, Beinbeuger), zuhause ein Plan mit Körpergewicht oder Kurzhanteln. Wichtiger als der perfekte Plan ist, dass du regelmässig gehst und das Gewicht langsam steigerst.
+Wie oft sollte ich als Anfänger trainieren?
+Zwei bis drei Mal pro Woche reicht. Die WHO empfiehlt Erwachsenen Krafttraining für alle grossen Muskelgruppen an mindestens zwei Tagen pro Woche.
+Wie lange dauert ein Training für Anfänger?
+Rund 30 bis 45 Minuten inklusive 5 Minuten Aufwärmen. Ein kurzes Training, das du wirklich machst, bringt mehr als ein langes, das du ausfallen lässt.
+Gibt es eine App mit fertigen Trainingsplänen für Anfänger?
+Ja, zum Beispiel GymButt fürs iPhone. Die App hat gratis Einsteiger-Trainings für Maschinen, Kurzhanteln und Körpergewicht, eine Anleitung mit typischen Fehlern zu jeder Übung und einen Pausentimer. Ohne Konto und ohne Werbung.
+Quelle: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020). Die Pläne ersetzen keine Beratung bei Beschwerden oder Vorerkrankungen.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/
+
+Anfänger › Kurzhanteln
+Kurzhantel-Trainingsplan
+Zwei Kurzhanteln, sechs Übungen, der ganze Körper. Zuhause oder in der Hantelecke im Gym.
+Kurz gesagt
+Mit Kurzhanteln trainierst du als Anfänger am besten 3 Mal pro Woche den ganzen Körper : Goblet Squat, Kurzhantel-Bankdrücken, einarmiges Rudern, Schulterdrücken, Ausfallschritte und Bizeps-Curls, je 2 bis 3 Sätze à 8 bis 12 Wiederholungen . Eine Bank oder ein stabiler Hocker reicht als Zubehör.
+Der Plan
+Übung Sätze × Wdh. Pause
+Goblet Squat (Hantel vor der Brust) 3 × 10–12 90 s
+Kurzhantel-Bankdrücken 3 × 8–12 90 s
+Einarmiges Rudern 3 × 10–12 pro Seite 60 s
+Schulterdrücken mit Kurzhanteln 3 × 8–12 90 s
+Ausfallschritte 2 × 8 pro Bein 75 s
+Bizeps-Curls 2 × 10–12 60 s
+Ohne Bank: Bankdrücken am Boden liegend (Floor Press), Rudern mit einer Hand auf dem Stuhl.
+Typische Fehler
+Schwung holen: Bei Curls und Schulterdrücken bleibt der Oberkörper ruhig. Lieber leichter.
+Rundrücken beim Rudern: Rücken lang, Hantel zur Hüfte ziehen, nicht zur Schulter.
+Knie fallen nach innen: Beim Goblet Squat zeigen die Knie in Richtung der Zehen.
+Immer das gleiche Gewicht: Schreib dein Gewicht auf und steigere, sobald alle Sätze leicht gehen.
+Wie geht es weiter?
+Nach 8 bis 12 Wochen kannst du schwerere Varianten nehmen: Bulgarische Kniebeuge statt Ausfallschritte, einbeiniges Kreuzheben, Arnold Press. Im Gym passt der Ganzkörperplan A/B . Ganz ohne Hanteln geht das Workout ohne Geräte .
+Mit GymButt
+Wer beim ersten Start «Zuhause mit Hanteln» wählt, bekommt in GymButt einen passenden Kurzhantel-Plan, für Einsteiger und für Erfahrene. Die App schlägt dir fürs nächste Mal das Gewicht vor und zeigt zu jeder Übung, wie sie geht. Gratis fürs iPhone.
+Häufige Fragen
+Welche Kurzhanteln brauche ich als Anfänger zuhause?
+Am praktischsten sind verstellbare Kurzhanteln bis etwa 10 bis 20 kg pro Hand. Feste Hanteln gehen auch: Viele Anfängerinnen und Anfänger kommen mit einem leichten Paar (4 bis 6 kg) und einem schweren Paar (8 bis 12 kg) gut durch die ersten Monate.
+Kann man nur mit Kurzhanteln den ganzen Körper trainieren?
+Ja. Mit Kniebeugen, Drücken, Rudern, Schulterdrücken und Ausfallschritten trainierst du alle grossen Muskelgruppen. Eine Bank oder ein stabiler Hocker hilft beim Bankdrücken und Rudern.
+Wie schwer sollten die Kurzhanteln sein?
+So schwer, dass die letzten zwei Wiederholungen eines Satzes anstrengend, aber sauber gehen. Für Beine darf es schwerer sein als für Schultern und Arme.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/muskelkater/
+
+Anfänger › Muskelkater
+Muskelkater: trainieren oder Pause?
+Nach dem ersten Training tut alles weh? Ganz normal. So gehst du damit um.
+Kurz gesagt
+Muskelkater kommt meist 1 bis 2 Tage nach dem Training und ist nach 3 bis 5 Tagen weg. Bei leichtem Muskelkater kannst du trainieren , am besten andere Muskeln. Bei starkem Muskelkater die betroffenen Muskeln schonen. Kein Muskelkater heisst nicht, dass das Training nichts gebracht hat.
+Leicht oder stark?
+Leicht Stark
+So fühlt es sich an zieht beim Treppensteigen jede Bewegung tut weh
+Training geht, andere Muskeln oder locker diese Muskeln schonen
+Was hilft aufwärmen, bewegen spazieren, Velo fahren, schlafen
+Muskelkater vorbeugen
+In den ersten zwei Wochen leichter starten, als du dir zutraust.
+Nicht jedes Training neue Übungen ausprobieren, sondern beim gleichen Plan bleiben.
+Gewicht langsam steigern, nicht in Sprüngen.
+Zwischen zwei Trainings für die gleichen Muskeln mindestens ein Ruhetag.
+Wann zum Arzt?
+Muskelkater ist harmlos. Bei Gelenkschmerzen, starker Schwellung, Schmerzen, die nach einer Woche nicht besser werden, oder sehr dunklem Urin nicht abwarten und ärztlich abklären lassen.
+Mit GymButt
+GymButt zeigt die Erholung pro Muskel: welche Muskeln bereit sind und welche noch Pause brauchen. Ruhetage zählen für den Streak, du verlierst also nichts, wenn du einen Tag aussetzt. Gratis fürs iPhone.
+Häufige Fragen
+Darf ich mit Muskelkater trainieren?
+Bei leichtem Muskelkater ja: Trainiere andere Muskeln oder bewege dich locker, nach dem Aufwärmen ist er oft fast weg. Bei starkem Muskelkater die betroffenen Muskeln schonen, bis es kaum noch zieht.
+Wie lange dauert Muskelkater?
+Er kommt meist 1 bis 2 Tage nach dem Training und ist nach rund 3 bis 5 Tagen weg. Vor allem neue Übungen lösen ihn aus.
+Was hilft gegen Muskelkater?
+Lockere Bewegung wie Spazieren oder Velofahren, genug Schlaf, genug Essen und Zeit. Ein Wundermittel gibt es nicht. Vorbeugen kannst du, indem du am Anfang leicht startest und langsam steigerst.
+Kein Muskelkater: hat das Training nichts gebracht?
+Doch. Muskelkater ist kein Gradmesser für ein gutes Training. Er wird mit der Zeit einfach weniger, weil sich der Körper an die Übungen gewöhnt.
+Wann sollte ich mit Muskelschmerzen zum Arzt?
+Bei Gelenkschmerzen, starker Schwellung, Schmerzen, die nach einer Woche nicht besser werden, oder sehr dunklem Urin nicht abwarten und ärztlich abklären lassen.
+Diese Seite ersetzt keine medizinische Beratung.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/
+
+Anfänger › Neujahr
+Neujahrsvorsatz Fitness
+«Dieses Jahr ziehen wir durch.» Damit es diesmal klappt: klein anfangen, fest einplanen, nicht allein.
+Kurz gesagt
+Damit der Fitness-Vorsatz hält, starte kleiner als du willst : in vier Wochen 2, 2, 3 und 3 Trainings . Leg feste Tage in den Kalender, plane Ruhetage ein und nimm dir jemanden mit . Eine verpasste Woche ist kein Grund aufzuhören.
+Der 4-Wochen-Neustart
+Woche Trainings Ziel
+1 2 Hingehen. Gewicht egal.
+2 2 Gleicher Plan, gleiche Tage.
+3 3 Ein Training mehr. Hier geben die meisten auf, du nicht.
+4 3 Routine. Das Gym ist jetzt dein Gym.
+Als Plan passt der Geräte-Plan im Gym oder das Workout ohne Geräte zuhause.
+5 Regeln, die wirklich helfen
+Feste Tage: «Montag und Donnerstag nach der Arbeit» statt «wenn ich Zeit habe».
+Kleine Ziele: Trainings zählen, nicht Kilos auf der Waage.
+Ruhetage gehören dazu: Muskeln wachsen in der Pause. Ein Ruhetag ist kein verpasster Tag.
+Nicht allein: Mit einer Freundin, einem Freund oder einer Gruppe, die sieht, ob du trainiert hast, gehst du eher hin.
+Nach einer Pause einfach weitermachen: Eine verpasste Woche? Nächste Woche wieder zwei Trainings, ohne Nachholen.
+Mehr dazu in 8 Tipps zum Dranbleiben und Streak mit Ruhetagen .
+Mit GymButt
+In GymButt zählt jedes Training für deinen Streak, Ruhetage und Joker schützen ihn. In Butties-Gruppen seht ihr, wer diese Woche trainiert hat, ohne Rangliste. Gratis fürs iPhone.
+Häufige Fragen
+Warum scheitern Fitness-Vorsätze so oft?
+Meist, weil der Start zu gross ist: fünf Trainings pro Woche, strenge Diät und kein Plan. Nach zwei bis drei Wochen ist die Motivation weg und eine verpasste Woche fühlt sich wie Scheitern an. Kleine, feste Ziele halten länger.
+Wie oft sollte ich im Januar trainieren?
+Starte mit 2 Trainings pro Woche in den ersten zwei Wochen und geh dann auf 3. So hast du nach vier Wochen zehn Trainings geschafft, ohne dich zu überfordern.
+Wann ist das Gym im Januar am vollsten?
+Meist Montag bis Mittwoch zwischen 17 und 20 Uhr, besonders in den ersten zwei Januarwochen. Früher Nachmittag, später Abend und Wochenendvormittage sind ruhiger.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/po-training/
+
+Anfänger › Po und Beine
+Po-Training im Gym
+Ein Po-Plan für den Einstieg. Mit Freihantel-Variante und einer Variante nur an Maschinen.
+Kurz gesagt
+Die besten Po-Übungen für Anfänger sind Hip Thrust, Rumänisches Kreuzheben und Bulgarische Kniebeuge , ergänzt durch Abduktoren und Kickbacks . Trainiere den Po 2 Mal pro Woche mit je 3 Sätzen à 10 bis 15 Wiederholungen und steigere das Gewicht langsam.
+Plan mit Freihanteln
+Übung Sätze × Wdh. Pause
+Hip Thrust (Rücken an der Bank) 3 × 10–12 90 s
+Rumänisches Kreuzheben mit Kurzhanteln 3 × 10–12 90 s
+Bulgarische Kniebeuge 2 × 8–10 pro Bein 75 s
+Abduktoren-Maschine 3 × 15 45 s
+Kickbacks am Kabel 2 × 12 pro Bein 45 s
+Glute Bridge (zum Schluss) 2 × 15 45 s
+Plan nur an Maschinen
+Wenn dir der Freihantelbereich noch nicht geheuer ist: Hip-Thrust-Maschine, Beinpresse mit den Füssen weit oben, Kickback-Maschine, Abduktoren, Rückenstrecker und Beinbeuger, je 3 Sätze à 10 bis 15. Die Füsse weit oben auf der Beinpresse verlagern die Arbeit von den Oberschenkeln mehr in den Po.
+Worauf achten?
+Hip Thrust: Oben den Po fest anspannen, Kinn leicht zur Brust, kein Hohlkreuz.
+Rumänisches Kreuzheben: Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken bleibt gerade.
+Bulgarische Kniebeuge: Oberkörper leicht nach vorn, dann arbeitet der Po mehr.
+Für die übrigen Muskeln passt der Geräte-Plan an einem anderen Tag.
+Mit GymButt
+In GymButt kannst du ein Training nur für Po und Beine generieren lassen, mit Maschinen, Freihanteln oder Körpergewicht. Die Muskelkarte zeigt, welche Muskeln diese Woche dran waren. Gratis fürs iPhone.
+Häufige Fragen
+Welche Übungen sind am besten für den Po?
+Hip Thrust und Glute Bridge, Rumänisches Kreuzheben, Bulgarische Kniebeuge und Ausfallschritte trainieren den grossen Gesässmuskel. Abduktoren-Maschine und Kickbacks kommen für den seitlichen Po dazu.
+Wie oft sollte ich den Po trainieren?
+Zwei Mal pro Woche gezielt reicht, mit mindestens einem Ruhetag dazwischen. Den Rest des Körpers trainierst du an den anderen Tagen oder im gleichen Training mit.
+Wird der Po nur mit Po-Training grösser?
+Muskeln wachsen durch Belastung, die langsam steigt, genug Protein und Schlaf. Ein guter Po-Plan hilft, aber nur, wenn du das Gewicht über die Wochen steigerst.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/probetraining/
+
+Anfänger › Probetraining
+Probetraining: Checkliste
+Morgen Probetraining, vielleicht allein? Mit dieser Liste weisst du, was kommt.
+Kurz gesagt
+Zum Probetraining im Fitnessstudio nimmst du Hallenschuhe, Handtuch, Trinkflasche, Schloss und Ausweis mit. Lass dir die wichtigsten Geräte zeigen , probier einen kurzen Plan an Maschinen aus und unterschreib nichts sofort: Laufzeit und Kündigungsfrist in Ruhe vergleichen.
+Einpacken
+Saubere Hallenschuhe und Sportkleidung
+Handtuch und Trinkflasche
+Schloss für den Spind
+Ausweis
+Einen Plan auf dem Handy, zum Beispiel den Plan mit 6 Geräten
+Fragen, die du stellen kannst
+Gibt es eine Geräteeinführung oder einen Trainingsplan dazu?
+Wann ist es am wenigsten voll?
+Wie lange läuft das Abo, und wie kündige ich?
+Gibt es Kurse oder ein Angebot für Einsteiger?
+Was du testest
+Fühlst du dich wohl? Atmosphäre, Musik, Sauberkeit.
+Gibt es genug Maschinen, damit du nicht ständig wartest?
+Wie weit ist es von zuhause oder der Arbeit? Ein Gym auf dem Weg besuchst du öfter.
+Allein zum Probetraining
+Allein gehen ist normal. Sag am Empfang, dass du neu bist, dann kümmert sich jemand um dich. Was dich sonst beim ersten Mal erwartet, steht unter Erstes Mal im Fitnessstudio .
+Mit GymButt
+Nimm GymButt schon zum Probetraining mit: Die App gibt dir beim ersten Start einen Plan für die Geräte, zeigt zu jeder Übung, wie sie geht, und dein erstes Training zählt schon für Butt. Gratis fürs iPhone, ohne Konto.
+Häufige Fragen
+Was passiert bei einem Probetraining im Fitnessstudio?
+Meist zeigt dir jemand vom Team die Räume und die wichtigsten Geräte, manchmal mit einem kurzen Training. Danach kannst du oft allein weitertrainieren und bekommst ein Angebot für ein Abo.
+Was nehme ich zum Probetraining mit?
+Hallenschuhe, Sportkleidung, Handtuch, Trinkflasche, ein Schloss für den Spind und einen Ausweis. Viele Studios wollen ihn bei der Anmeldung sehen.
+Kann ich ein Probetraining allein machen?
+Ja, das machen die meisten. Sag am Empfang, dass du neu bist, dann bekommst du die Einführung. Mit einem Plan auf dem Handy weisst du danach, was du ausprobieren willst.
+Muss ich nach dem Probetraining gleich unterschreiben?
+Nein. Nimm das Angebot mit nach Hause und vergleiche Laufzeit, Kündigungsfrist und Kosten in Ruhe. Ein gutes Studio drängt dich nicht.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/satzpause/
+
+Anfänger › Satzpause
+Wie lange Pause zwischen den Sätzen?
+Kurze Antwort: so lange, dass der nächste Satz wieder gut geht. Hier die Zahlen dazu.
+Kurz gesagt
+Pausiere 2 bis 3 Minuten bei grossen Übungen wie Kniebeugen und Kreuzheben, 60 bis 90 Sekunden an Maschinen und 45 bis 60 Sekunden bei kleinen Muskeln wie Bizeps, Schultern seitlich oder Waden.
+Die Tabelle
+Übungsart Beispiele Pause
+Grosse Freihantelübungen Kniebeuge, Kreuzheben, Bankdrücken 2–3 Min.
+Maschinen und Kurzhanteln Beinpresse, Latzug, Brustpresse 60–90 s
+Kleine Muskeln Curls, Seitheben, Waden 45–60 s
+Bauch und Halteübungen Plank, Dead Bug 30–45 s
+Woran du merkst, dass die Pause passt
+Der Atem ist wieder ruhig.
+Du schaffst im nächsten Satz ungefähr gleich viele Wiederholungen.
+Die Technik bleibt sauber.
+Kommst du im zweiten Satz nur noch auf die Hälfte der Wiederholungen, war die Pause zu kurz. Wenig Zeit? Im 30-Minuten-Workout sparen Supersätze Zeit, ohne dass die Pausen zu kurz werden.
+Mit GymButt
+Nach jedem abgehakten Satz startet in GymButt der Pausentimer, mit passender Pause pro Übung. Er läuft auf dem Sperrbildschirm und in der Dynamic Island weiter, und am Ende kommt ein Gong. Gratis fürs iPhone.
+Häufige Fragen
+Wie lange sollte die Pause zwischen den Sätzen sein?
+Für Anfänger: 60 bis 90 Sekunden an Maschinen, 2 bis 3 Minuten bei grossen Freihantelübungen wie Kniebeugen oder Kreuzheben und 45 bis 60 Sekunden bei kleinen Muskeln wie Bizeps oder Waden.
+Ist eine kurze Satzpause besser für den Muskelaufbau?
+Nein. Zu kurze Pausen kosten Wiederholungen im nächsten Satz. Für Muskelaufbau ist wichtiger, dass du sauber und nahe an der Anstrengungsgrenze trainierst. Die Pause darf so lang sein, dass der nächste Satz wieder gut geht.
+Was mache ich in der Satzpause?
+Durchatmen, etwas trinken, das Gewicht für den nächsten Satz einstellen. Wer Zeit sparen will, macht einen Supersatz mit einer Übung für andere Muskeln.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/trainingsplan-geraete/
+
+Anfänger › Trainingsplan
+Trainingsplan Fitnessstudio: 6 Geräte
+Dein erstes Training im Gym oder Fitnesscenter, wenn du null Plan hast. Sechs Maschinen, je drei Sätze, rund 45 Minuten.
+Kurz gesagt
+Mach als Anfänger im Fitnessstudio 6 Geräte mit je 3 Sätzen à 10 bis 12 Wiederholungen : Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse und Beinbeuger. Das trainiert den ganzen Körper in rund 45 Minuten. Wiederhole den Plan 2 bis 3 Mal pro Woche .
+Der Plan
+Gerät Sätze × Wdh. Pause
+Beinpresse Oberschenkel, Po 3 × 10–12 90 s
+Brustpresse Brust, Trizeps 3 × 10–12 90 s
+Latzug Rücken, Bizeps 3 × 10–12 90 s
+Rudern mit Brustpolster oberer Rücken 3 × 10–12 75 s
+Schulterpresse Schultern 3 × 10–12 75 s
+Beinbeuger hintere Oberschenkel 3 × 12 60 s
+Vorher 5 Minuten aufwärmen , zum Beispiel auf dem Rudergerät oder Crosstrainer, und an der ersten Maschine einen leichten Satz zum Eingewöhnen.
+So stellst du die Geräte ein
+Ausführlicher, mit Bildern in der App: Geräte im Fitnessstudio erklärt .
+Beinpresse: Füsse schulterbreit. Oben die Knie nie ganz durchdrücken, unten nur so tief, wie der Rücken am Polster bleibt.
+Brustpresse: Sitz so einstellen, dass die Griffe auf Höhe der Brust sind, nicht beim Hals.
+Latzug: Knie unter das Polster klemmen. Stange zur Brust ziehen, nicht in den Nacken.
+Rudern: Brust ans Polster, Arme am Start gestreckt. Dann die Ellbogen nach hinten ziehen.
+Schulterpresse: Sitz so hoch, dass die Griffe am Anfang knapp über den Schultern sind.
+Beinbeuger: Das Knie gehört auf die Drehachse der Maschine. Meist ist sie farbig markiert.
+Unsicher? Frag beim ersten Besuch nach einer Einführung. In vielen Gyms ist sie gratis.
+Dein zweites Training: Plan B mit Kurzhanteln
+Nach ein paar Wochen an den Geräten kannst du Plan A (die Maschinen oben) mit Plan B abwechseln: Woche 1 Montag A, Mittwoch B, Freitag A, Woche 2 umgekehrt.
+Übung Sätze × Wdh. Pause
+Goblet Squat 3 × 10 90 s
+Kurzhantel-Bankdrücken 3 × 10 90 s
+Einarmiges Rudern 3 × 10 pro Seite 75 s
+Seitheben 3 × 12–15 60 s
+Wadenheben 3 × 15 60 s
+Plank 3 × 30 s 45 s
+Beim Seitheben reicht wenig Gewicht. Wirklich.
+Wie steigern?
+Bleib 8 bis 12 Wochen beim gleichen Plan. Schaffst du an einem Gerät in allen Sätzen 12 saubere Wiederholungen, nimm beim nächsten Mal die nächste Gewichtsstufe und starte wieder bei 10. Nach einigen Wochen kannst du zum Ganzkörperplan mit Kurzhanteln wechseln oder beide abwechseln.
+Und wenn ein Gerät besetzt ist?
+Frag, wie viele Sätze noch kommen, oft kann man abwechseln. Oder nimm eine Ersatzübung: Goblet Squat statt Beinpresse, Kurzhantel-Bankdrücken statt Brustpresse. Alle sechs Ersatzübungen stehen unter Gerät besetzt .
+Mit GymButt
+Diesen Plan gibt es in GymButt als fertige Vorlage «Anfänger · Maschinen». Zu jedem Gerät zeigt die App eine Figur, die Anleitung und die typischen Fehler, merkt sich dein Gewicht und startet nach jedem Satz den Pausentimer. Butt bekommt für jedes Training XP und neue Items. Gratis fürs iPhone.
+Häufige Fragen
+Welche Geräte sollte ich als Anfänger im Fitnessstudio benutzen?
+Für den Anfang reichen sechs Maschinen, die es in fast jedem Gym gibt: Beinpresse, Brustpresse, Latzug, Rudergerät mit Brustpolster, Schulterpresse und Beinbeuger. Zusammen trainieren sie den ganzen Körper.
+Warum Maschinen statt Freihanteln am Anfang?
+Maschinen führen die Bewegung. Du kannst dich auf Gewicht und Atmung konzentrieren, statt auf Gleichgewicht, und lernst die Muskeln kennen. Nach ein paar Wochen kannst du einzelne Übungen durch Kurzhanteln ersetzen.
+Wie viel Gewicht nehme ich an den Geräten?
+Starte so leicht, dass 12 Wiederholungen sauber gehen und die letzten zwei anstrengend sind. Schreib das Gewicht auf. Schaffst du in allen drei Sätzen 12, nimm beim nächsten Mal die nächste Stufe.
+Wie oft pro Woche soll ich den Geräte-Plan machen?
+Zwei bis drei Mal pro Woche mit mindestens einem Ruhetag dazwischen, zum Beispiel Montag, Mittwoch und Freitag.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/uebungen-lernen/
+
+Anfänger › Übungen lernen
+Übungen lernen in Stufen
+Liegestütze, Kniebeuge und der erste Klimmzug. Starte dort, wo 10 saubere Wiederholungen gehen.
+Kurz gesagt
+Liegestütze, Kniebeuge und Klimmzug lernst du am besten in Stufen : Starte mit der leichtesten Variante, bei der 3 Sätze à 10 saubere Wiederholungen gehen, und geh erst dann zur nächsten. Für den ersten Klimmzug rechne mit einigen Wochen.
+Liegestütze lernen in 4 Stufen
+Stufe Variante Weiter, wenn
+1 Hände an einer Bank oder einem Tisch 3 × 10 sauber
+2 Auf den Knien 3 × 10 sauber
+3 Klassisch am Boden 3 × 10 sauber
+4 Füsse erhöht du willst mehr
+Körper bleibt ein gerades Brett, Ellbogen etwa 45 Grad vom Körper, Brust fast bis zum Boden.
+Kniebeuge lernen in 4 Stufen
+Stufe Variante Weiter, wenn
+1 Auf eine Box oder Bank absitzen und aufstehen 3 × 12 sauber
+2 Ohne Gewicht, ohne Box 3 × 15 sauber
+3 Goblet Squat mit Kurzhantel 3 × 12 mit gutem Gewicht
+4 Kniebeuge mit Langhantel mit Einführung
+Fersen bleiben am Boden, Knie zeigen in Richtung der Zehen, Hüfte nach hinten und unten.
+Der erste Klimmzug in 5 Stufen
+Stufe Übung Wofür
+1 Latzug Rückenkraft aufbauen
+2 Schulterblätter an der Stange runterziehen Startposition lernen
+3 Assistierter Klimmzug (Maschine oder Band) die ganze Bewegung
+4 Negativ: oben starten, 3–5 Sekunden ablassen Kraft für den Zug
+5 Der erste ganze Klimmzug feiern
+Mehr zur richtigen Ausführung unter Anfängerfehler . Liegestütze und Kniebeugen sind auch Teil vom Workout zuhause ohne Geräte .
+Mit GymButt
+Fast alle Stufen gibt es in GymButt als eigene Übung mit Figur und Anleitung, vom Liegestütz an der Bank bis zum assistierten Klimmzug. Die App zeigt deine Rekorde pro Übung, so siehst du, wann die nächste Stufe dran ist. Gratis fürs iPhone.
+Häufige Fragen
+Wie lerne ich Liegestütze, wenn ich keinen schaffe?
+Starte erhöht mit den Händen an einer Bank oder einem Tisch, dann auf den Knien, dann klassisch und zuletzt mit erhöhten Füssen. Geh zur nächsten Stufe, wenn 3 Sätze à 10 saubere Wiederholungen gehen.
+Wie lange dauert es, bis man einen Klimmzug schafft?
+Bei null starten die meisten mit ein paar Wochen bis wenigen Monaten Training. Der Weg: Latzug, Schulterblätter aktivieren, assistierte Klimmzüge, negative Klimmzüge, dann der erste ganze.
+Wie mache ich eine Kniebeuge richtig?
+Füsse etwa schulterbreit, Fersen bleiben am Boden, Knie zeigen in Richtung der Zehen, Hüfte nach hinten und unten, Rücken lang. Lern es zuerst mit einer Box als Ziel, dann ohne Gewicht, dann mit einer Kurzhantel vor der Brust.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/wieder-anfangen/
+
+Anfänger › Wieder anfangen
+Wieder anfangen nach einer Pause
+Gym-Flaute, Ferien, krank gewesen? Kein Drama. So kommst du zurück, ohne dich zu überfordern.
+Kurz gesagt
+Nach einer Pause startest du mit 2 Trainings pro Woche und etwa 50 bis 70 Prozent der alten Gewichte . Nach zwei Wochen gehst du auf 3 Trainings. Muskeln kommen schneller zurück als beim ersten Aufbau. Wichtig ist nur: nicht nachholen, einfach weitermachen .
+Deine ersten 4 Wochen zurück
+Woche Trainings Gewicht
+1 2 rund 50 % von früher
+2 2 rund 60 %
+3 3 rund 70–80 %
+4 3 steigern, solange es sauber geht
+Rechne in den ersten Tagen mit Muskelkater . Als Plan passt der Geräte-Plan oder dein alter Plan mit weniger Gewicht.
+Raus aus der Gym-Flaute
+Mini-Ziel: Ein Training diese Woche. 20 Minuten zählen.
+Fester Tag: «Dienstag 18 Uhr» im Kalender statt «irgendwann».
+Kein schlechtes Gewissen: Verpasste Wochen holst du nicht nach.
+Nicht allein: Mit jemandem, der sieht, ob du trainiert hast, gehst du eher hin.
+Mit GymButt
+In GymButt bestraft der Streak keine Ruhetage, und zwei Joker pro Monat fangen eine verpasste Woche ab. Butt lümmelt nach ein paar Tagen ohne Bewegung auf dem Sofa, ein Training holt Butt sofort zurück. Level und Items gehen nie verloren. Gratis fürs iPhone.
+Häufige Fragen
+Wie fange ich nach einer langen Pause wieder mit dem Training an?
+Mit 2 Trainings pro Woche und etwa 50 bis 70 Prozent der Gewichte von früher. Nach zwei Wochen gehst du auf 3 Trainings und steigerst das Gewicht, solange die Technik sauber bleibt.
+Verliere ich nach einer Pause alle Muskeln?
+Nein. Kraft und Muskeln gehen langsamer verloren, als man denkt, und kommen schneller zurück als beim ersten Aufbau. Nach ein paar Wochen bist du meist wieder nahe am alten Stand.
+Wie komme ich aus einer Gym-Flaute raus?
+Mach das Ziel klein: ein Training diese Woche, 20 Minuten reichen. Leg einen festen Tag in den Kalender und nimm jemanden mit. Nicht nachholen, einfach weitermachen.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/
+
+Anfänger › Zuhause
+Workout zuhause ohne Geräte
+Sechs Übungen, nur mit Körpergewicht, rund 30 Minuten. Für alle, die (noch) nicht ins Gym wollen.
+Kurz gesagt
+Ein gutes Anfänger-Workout für zuhause ohne Geräte besteht aus Kniebeugen, Ausfallschritten, Glute Bridge, Liegestützen, Superman und Plank , je 3 Sätze . Das trainiert Beine, Po, Brust, Rücken und Bauch in rund 30 Minuten . Mach es 3 Mal pro Woche.
+Das Workout
+Übung Sätze × Wdh. Pause
+Kniebeugen 3 × 12–15 60 s
+Ausfallschritte rückwärts 3 × 8 pro Bein 60 s
+Glute Bridge (Hüfte heben) 3 × 12–15 45 s
+Liegestütze (erhöht oder am Boden) 3 × 5–10 75 s
+Superman (Bauchlage, Arme und Beine heben) 3 × 10–12 45 s
+Unterarmstütz (Plank) 3 × 20–30 s 45 s
+Davor 3 bis 5 Minuten locker werden: Hampelmann, Armkreisen, ein paar langsame Kniebeugen. Mehr dazu unter Aufwärmen .
+Leichter oder schwerer machen
+Übung Leichter Schwerer
+Kniebeugen auf einen Stuhl absitzen 3 Sekunden runter, unten 1 Sekunde halten
+Ausfallschritte an der Wand festhalten Bulgarische Kniebeuge mit Fuss auf dem Sofa
+Glute Bridge kleinere Bewegung einbeinig
+Liegestütze Hände auf Tisch oder Wand Füsse erhöht
+Plank auf den Knien ein Bein anheben
+So steigerst du dich
+Schaffst du in allen Sätzen die obere Zahl, mach beim nächsten Mal 2 Wiederholungen mehr oder nimm die schwerere Variante. Nach ein paar Wochen kannst du auf den Kurzhantel-Plan wechseln oder ins Gym zum Geräte-Plan .
+Mit GymButt
+Wer beim ersten Start «Ohne Geräte» wählt, bekommt in GymButt ein fertiges Körpergewicht-Training. Jede Übung hat eine Figur und eine Anleitung, der Halte-Timer zählt die Plank-Sekunden mit und Butt bekommt für jedes Training XP. Gratis fürs iPhone, ohne Konto.
+Häufige Fragen
+Kann man ohne Geräte Muskeln aufbauen?
+Ja, besonders am Anfang. Solange die Übungen anstrengend sind, wachsen die Muskeln auch mit Körpergewicht. Wird es zu leicht, machst du langsamer, mehr Wiederholungen oder eine schwerere Variante, zum Beispiel einbeinig.
+Wie oft sollte ich zuhause trainieren?
+Drei Mal pro Woche den ganzen Körper, mit einem Ruhetag dazwischen. An den anderen Tagen reicht ein Spaziergang.
+Was brauche ich für ein Workout zuhause?
+Etwas Platz, eine Matte oder einen Teppich und eine Wand. Für Liegestütze an der Erhöhung reicht ein stabiler Tisch oder die Sofalehne.
+Was mache ich, wenn ich keinen Liegestütz schaffe?
+Mach sie erhöht, mit den Händen auf einem Tisch, einer Bank oder an der Wand. Je höher die Hände, desto leichter. Senk die Höhe Woche für Woche, bis es am Boden klappt.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
 
 ## https://gymbutt.ch/en/compare/
 
@@ -602,7 +1297,15 @@ GymButt is free on the App Store, for iPhone.
 What's new in GymButt
 App versions and changes, newest first.
 In short
-The current version is GymButt 1.1.0 with CoachButt , your personal training and nutrition plan in GymButt Pro. In return, all former Pro features are now free. This page lists what each version adds.
+The current version is GymButt 1.1.1 with a new start for beginners : the app asks a few quick questions on first launch and gives you a matching starter plan. Since 1.1.0, GymButt Pro includes CoachButt , and everything else is free. This page lists what each version adds.
+Version 1.1.1 · November 2026
+A new start for everyone who is just getting into the gym.
+Welcome with a starter plan: a few quick questions (such as where you train and how experienced you are) and you get a matching workout right away: on machines, with dumbbells or without equipment.
+Instructions open: in your first three workouts the instructions for every exercise are already expanded.
+Starting weight tip: a hint on how heavy to start your first set.
+During workouts: the button in the rest bar says "Set done" while a set is open, the hold timer keeps running when you switch exercises, and longer planks count as records.
+CoachButt: feedback when you create a new plan.
+Anonymous usage statistics that you can turn off in Settings.
 Version 1.1.0 · November 2026
 New in the GymButt Pro subscription: CoachButt. Everything that used to be Pro is now free for everyone.
 CoachButt: a personal training and nutrition plan from your answers about your goal, experience, training days, time, equipment and diet. The plan sits in your calendar, with exercises, sets and reps and matching recipes every day.
@@ -629,8 +1332,89 @@ Getting updates
 The App Store installs new versions automatically if you have automatic updates turned on. This page is extended with every version. Feedback and wishes are welcome at gymbutt@outlook.com.
 FAQ
 Which version of GymButt is current?
-The current version is 1.0.0, the first release on the App Store in November 2026.
+The current version is 1.1.1 from November 2026. It brings a new welcome with a starter plan for beginners.
 Where can I see which version I have?
 In the App Store under your profile in the updates list, or in the app under Settings.
 Get Butt off the couch
 GymButt is free on the App Store, for iPhone.
+
+## https://gymbutt.ch/ratgeber/erste-woche-im-gym/
+
+Anfänger › Erste Woche im Gym
+Erste Woche im Gym
+Du musst nicht alles wissen. Du musst nur anfangen und dreimal hingehen.
+Kurz gesagt
+Plane in der ersten Woche drei Trainingstage mit Ruhetagen dazwischen, starte mit einem fertigen Training für Anfänger , notiere jeden Satz und nimm bewusst leichte Gewichte. Ziel der ersten Woche ist nicht Leistung, sondern dass der Gang ins Gym zur Gewohnheit wird.
+Vorbereitung am Tag davor
+Lade GymButt, öffne die Einstellungen und wähle deine Trainingstage , zum Beispiel Montag, Mittwoch und Freitag. Wähle dann ein fertiges Training für Anfänger. Es gibt sie mit Eigengewicht, freien Gewichten oder Geräten, je nachdem, was dein Gym hat. Pack Wasser und ein Handtuch ein und leg dir die Zeit in den Kalender.
+Montag: erstes Training
+Mach das Training Übung für Übung. Jede Übung hat eine Figur, eine Anleitung und typische Fehler. Starte mit leichten Gewichten, 3 Sätze mit 8 bis 12 Wiederholungen, und höre auf, wenn du merkst, dass die Technik leidet. Der Pausentimer läuft auf dem Sperrbildschirm, du musst die App nicht offen lassen. Danach bekommt dein Butt die ersten XP.
+Dienstag: Ruhetag
+Du musst nichts tun. Ein Ruhetag zählt für deinen Streak und gibt sogar XP. Etwas Bewegung wie ein Spaziergang schadet nicht, ist aber kein Muss. Muskelkater ist am zweiten Tag normal.
+Mittwoch und Freitag
+Wiederhole das Training. GymButt schlägt dir fürs nächste Mal ein Gewicht vor. Schaffst du in allen Sätzen 12 Wiederholungen sauber, darfst du steigern. Wer mehr Abwechslung will, wechselt zwischen zwei Trainings, wie im Trainingsplan für Anfänger beschrieben.
+Wochenende: Rückblick
+Schau in den Verlauf: Wie viele Trainings, wie viele Sätze? Auf der Muskelkarte siehst du, welche Muskeln du getroffen hast. Ein Training ist geschafft, wenn du es gemacht hast, auch wenn es kurz war.
+Häufige Anfängerfehler
+Zu schwer starten und dann nach zwei Wochen aufhören.
+Jeden Tag trainieren, ohne Ruhetage.
+Sich mit anderen im Gym vergleichen.
+Nichts aufschreiben, denn ohne Zahlen siehst du keinen Fortschritt.
+Mit GymButt
+Wenn die Motivation sinkt, hilft das Mindestziel: 20 Minuten oder drei Übungen. Es zählt für den Streak, und du hast dein Training gemacht. Mehr dazu im Motivations-Ratgeber .
+FAQ
+Wie oft soll ich in der ersten Woche ins Gym?
+Drei Mal reicht, zum Beispiel Montag, Mittwoch und Freitag. Dazwischen liegen Ruhetage, in denen sich die Muskeln erholen.
+Mit welchem Gewicht fange ich an?
+Mit einem leichten Gewicht, das du 12 Mal sauber schaffst. GymButt schlägt dir danach Gewichte vor. Steigern darfst du, sobald du in allen Sätzen 12 Wiederholungen schaffst.
+Muss ich schon in der ersten Woche alles können?
+Nein. Du lernst die Übungen mit der Zeit. In GymButt hat jede Übung eine Figur, eine Anleitung und typische Fehler.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.
+
+## https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/
+
+Anfänger › Training
+Trainingsplan für Anfänger
+3 Tage pro Woche, zwei Ganzkörperpläne im Wechsel, ungefähr 45 Minuten pro Training.
+Kurz gesagt
+Trainiere am Anfang dreimal pro Woche den ganzen Körper , zum Beispiel Montag, Mittwoch und Freitag. Wechsle zwischen Plan A und Plan B, mache 3 Sätze mit 8 bis 12 Wiederholungen und erhöhe das Gewicht, sobald du in allen Sätzen 12 schaffst.
+Warum Ganzkörper?
+Als Anfänger lernst du die Bewegungen am schnellsten, wenn du sie oft übst. Mit einem Ganzkörperplan kommt jede Muskelgruppe zwei- bis dreimal pro Woche dran, und ein verpasstes Training wirft dich nicht aus dem Plan. Die WHO empfiehlt Erwachsenen Krafttraining für alle grossen Muskelgruppen an mindestens zwei Tagen pro Woche.
+Plan A
+Übung Sätze × Wdh. Pause
+Goblet Squat (Kniebeuge mit Kurzhantel) 3 × 8–12 90 s
+Bankdrücken oder Liegestütze 3 × 8–12 90 s
+Rudern am Kabelzug 3 × 8–12 90 s
+Schulterdrücken mit Kurzhanteln 2 × 10–12 60 s
+Unterarmstütz (Plank) 3 × 20–40 s 45 s
+Plan B
+Übung Sätze × Wdh. Pause
+Rumänisches Kreuzheben mit Kurzhanteln 3 × 8–12 90 s
+Latzug 3 × 8–12 90 s
+Ausfallschritte 2 × 10 pro Bein 60 s
+Schrägbankdrücken mit Kurzhanteln 3 × 8–12 90 s
+Dead Bug 3 × 10 pro Seite 45 s
+So sieht eine Woche aus
+Woche 1: Montag A, Mittwoch B, Freitag A. Woche 2: Montag B, Mittwoch A, Freitag B. Dazwischen Ruhetage, an denen ein Spaziergang oder lockeres Velofahren reicht.
+Wie schwer?
+Wähle ein Gewicht, bei dem die letzten zwei Wiederholungen schwer, aber sauber gehen. Schaffst du in allen Sätzen 12 Wiederholungen, nimm beim nächsten Mal etwa 2,5 kg mehr und starte wieder bei 8. So steigerst du dich Schritt für Schritt, ohne zu raten.
+Typische Fehler am Anfang
+Zu schwer starten: Technik zuerst, das Gewicht kommt von allein.
+Jedes Mal etwas anderes machen: Bleib 8 bis 12 Wochen beim gleichen Plan, sonst siehst du keinen Fortschritt.
+Kein Protokoll: Ohne Notizen weisst du nächste Woche nicht mehr, was du gehoben hast.
+Ruhetage auslassen: Muskeln wachsen in der Pause, nicht im Training.
+Lieber an Maschinen oder zuhause?
+Wer sich in der Hantelecke noch nicht wohlfühlt, startet mit dem Trainingsplan mit 6 Geräten . Ohne Gym geht das Workout zuhause ohne Geräte oder der Kurzhantel-Plan . Alle Pläne stehen unter Gym für Anfänger .
+Mit GymButt
+GymButt hat fertige Anfänger-Trainings mit Körpergewicht, Freihanteln oder Maschinen. Die App zeigt dir zu jeder Übung eine Figur mit Anleitung, merkt sich dein letztes Gewicht und schlägt vor, wann du steigern kannst. Ruhetage zählen für den Streak, und Butt bekommt für jedes Training XP und neue Items.
+Häufige Fragen
+Wie oft pro Woche sollten Anfänger trainieren?
+Zwei bis drei Ganzkörpertrainings pro Woche mit mindestens einem Ruhetag dazwischen reichen am Anfang. Die WHO empfiehlt Erwachsenen Krafttraining an mindestens zwei Tagen pro Woche.
+Wie viele Sätze und Wiederholungen für Anfänger?
+Ein guter Start sind 2 bis 3 Sätze pro Übung mit 8 bis 12 Wiederholungen und 1 bis 2 Minuten Pause. Das Gewicht ist richtig, wenn die letzten zwei Wiederholungen schwer, aber sauber gehen.
+Wann sollte ich das Gewicht erhöhen?
+Wenn du in allen Sätzen 12 saubere Wiederholungen schaffst, nimm beim nächsten Mal etwa 2,5 kg mehr (bei Kurzhanteln den nächsten Schritt) und starte wieder bei 8.
+Quelle: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020). Dieser Plan ersetzt keine Beratung bei Beschwerden oder Vorerkrankungen.
+Hol Butt vom Sofa
+GymButt ist gratis im App Store erhältlich, für iPhone.

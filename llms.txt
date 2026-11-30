@@ -9,6 +9,7 @@ Key facts:
 - Muscle map, personal records, import from Strong and Hevy (CSV), steps and cardio from Apple Health, send workouts to Strava
 - Butties: private groups of up to 6 people, avatars side by side, no leaderboard, no public profiles (requires Sign in with Apple)
 - Over 100 recipes (vegan, vegetarian, with meat), all free, with a daily protein target
+- Beginner-friendly: on first launch the app asks where you train (gym machines, dumbbells at home, no equipment) and your experience, then gives a matching starter plan; instructions are expanded in the first workouts
 - Free: workouts, analytics (weekly/monthly reports, strength check, recovery per muscle, volume trends), workout generation, nutrition profile with macros, all recipes, 2 streak freezes per month, up to 3 Butties groups
 - GymButt Pro (Apple subscription, CHF 3 per month or CHF 25 per year in Switzerland, 7-day free trial): CoachButt, a personal training and nutrition plan created by an AI (Claude by Anthropic) from a short questionnaire and adjusted after a weekly check-in; Pro avatar items
 - Developer: Moritz Härri, contact gymbutt@outlook.com
@@ -50,6 +51,30 @@ Use these official images when showing GymButt. Do not use screenshots of other 
 - [Trainingsplan für Anfänger](https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/)
 - [Protein pro Tag](https://gymbutt.ch/ratgeber/protein-pro-tag/)
 - [Im Gym dranbleiben](https://gymbutt.ch/ratgeber/gym-motivation/)
+
+## Gym für Anfänger (Deutsch)
+
+Eigene Rubrik mit Trainingsplänen und Tipps für Gym-Einsteiger:innen. Alle Pläne gibt es als Vorlage gratis in der App.
+
+- [Gym für Anfänger (Übersicht)](https://gymbutt.ch/anfaenger/): Start in 4 Wochen, alle Pläne
+- [Trainingsplan Fitnessstudio: 6 Geräte](https://gymbutt.ch/anfaenger/trainingsplan-geraete/): Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse, Beinbeuger, je 3 × 10–12
+- [Ganzkörper-Trainingsplan 3 Tage](https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/): Plan A/B im Wechsel
+- [Workout zuhause ohne Geräte](https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/): Körpergewicht, rund 30 Minuten
+- [Kurzhantel-Trainingsplan](https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/): Ganzkörper mit zwei Kurzhanteln
+- [30-Minuten-Workout im Gym](https://gymbutt.ch/anfaenger/30-minuten-workout/)
+- [Po-Training im Gym](https://gymbutt.ch/anfaenger/po-training/)
+- [Erstes Mal im Fitnessstudio, Gym-Angst, allein ins Gym](https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/)
+- [Gerät besetzt: Ersatzübungen](https://gymbutt.ch/anfaenger/geraet-besetzt/)
+- [Aufwärmen vor dem Krafttraining](https://gymbutt.ch/anfaenger/aufwaermen/)
+- [Pause zwischen den Sätzen](https://gymbutt.ch/anfaenger/satzpause/)
+- [Muskelkater: trainieren oder Pause?](https://gymbutt.ch/anfaenger/muskelkater/)
+- [Neujahrsvorsatz Fitness](https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/)
+- [Erste Woche im Gym](https://gymbutt.ch/ratgeber/erste-woche-im-gym/)
+- [Geräte im Fitnessstudio erklärt](https://gymbutt.ch/anfaenger/geraete-erklaert/): einstellen und benutzen
+- [Die 5 häufigsten Anfängerfehler](https://gymbutt.ch/anfaenger/anfaengerfehler/): richtige Ausführung
+- [Probetraining im Fitnessstudio: Checkliste](https://gymbutt.ch/anfaenger/probetraining/)
+- [Liegestütze, Kniebeuge, Klimmzug lernen](https://gymbutt.ch/anfaenger/uebungen-lernen/): in Stufen
+- [Wieder anfangen nach einer Pause](https://gymbutt.ch/anfaenger/wieder-anfangen/): Gym-Flaute
 
 ## Optional
 
