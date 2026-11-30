@@ -27,7 +27,7 @@
     --ink: #EDE6DD; --paper: #1D2624; --oat: #141B19; --sand: #26302D; --euca: #3F6B60; --pine: #8FB7A9;
     --muted: #A6B5AF;
   }
-  .hero-butt, .logo .badge svg { color: #FFF8EC; }
+  :root .hero-butt, :root .logo .badge svg { color: #FFF8EC; }
 }
 
 * { box-sizing: border-box; }
@@ -84,6 +84,15 @@ h3 { font-size: 26px; font-weight: 700; line-height: 1.1; margin: 0 0 8px; }
 .tube .f { stroke: var(--euca); }
 .hero-butt { position: absolute; z-index: 3; right: 6%; bottom: 40px; width: clamp(150px, 22vw, 320px); color: var(--euca); }
 .hero-butt svg { width: 100%; height: auto; display: block; }
+button.hero-butt { background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.hero-butt svg { transition: transform .2s cubic-bezier(.2,.7,.3,1); }
+.hero-butt.turning svg, .hero-butt.turning:hover svg { transform: scaleX(0); transition: transform .16s cubic-bezier(.5,0,.8,.4); }
+.hero-butt:hover svg { transform: rotate(-2deg); }
+.hero-butt:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; border-radius: 24px; }
+.butt-hint { position: absolute; right: 50%; top: -24%; display: flex; flex-direction: column; align-items: flex-end; color: var(--ink); pointer-events: none; transition: opacity .3s; }
+.butt-hint span { font: 800 22px/1 var(--display); text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; transform: rotate(-8deg); }
+.hero-butt .butt-hint svg.hint-arrow { width: 62px; height: 54px; margin: 2px 0 0 0; transform: none; transition: none; }
+@media (prefers-reduced-motion: reduce) { .hero-butt svg, .hero-butt.turning svg { transition: none; } .hero-butt:hover svg { transform: none; } }
 
 .sticker { position: absolute; z-index: 3; border: var(--line); border-radius: 20px; display: grid; place-items: center; font: 800 22px/1 var(--display); color: var(--on-pastel); text-transform: uppercase; }
 .sticker svg { width: 56%; height: 56%; }
@@ -137,8 +146,10 @@ footer .row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   nav.top .pill { flex: none; padding: 8px 14px; }
   .band.hero { min-height: 0; padding-bottom: 300px; }
   .hero-butt { right: 10%; bottom: 28px; width: 140px; }
+  .butt-hint span { font-size: 17px; }
+  .hero-butt .butt-hint svg.hint-arrow { width: 40px; height: 34px; }
   .s-flame { width: 64px; height: 64px; top: auto !important; right: auto !important; left: 10%; bottom: 150px; }
-  .s-crown { width: 60px; height: 60px; top: auto !important; right: 48% !important; bottom: 230px; }
+  .s-crown { width: 60px; height: 60px; top: auto !important; right: auto !important; left: 12%; bottom: 240px; }
   .s-xp { display: none; }
   .band { padding: 56px 0; }
   .get .txt { padding: 28px; }
