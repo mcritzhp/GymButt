@@ -771,7 +771,8 @@ Use without an account Yes – –
 Import from the other apps Strong and Hevy – –
 Details about Strong and Hevy to the best of our knowledge, as of November 2026. "–" means not checked or not the app's focus.
 When GymButt fits
-When you know what you want to do at the gym but don't always go. GymButt rewards every workout with XP and new items for Butt, protects your streak with rest days and freezes, and the muscle map shows what fell short this week. If you train with friends, Butties shows who has already been, without comparing yourself to strangers.
+When you're new to the gym or starting over. GymButt first asks how much experience you have and whether you train at the gym, at home with dumbbells or with no equipment. Then you get a ready-made first plan; for beginners it uses machines that guide the movement. In your first workouts, the how-to is open for every exercise and GymButt helps you pick a starting weight. After that, the app suggests when to go up.
+The hardest part at the start is sticking with it. That's why every workout earns XP and new items for Butt, rest days and freezes protect your streak, and the muscle map shows what fell short this week. If you train with friends, Butties shows who has already been, without comparing yourself to strangers. And if you already know what you're doing, just bring your own plan.
 When Strong fits
 When you want a quick, no-frills log and don't need extras.
 When Hevy fits
