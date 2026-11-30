@@ -27,6 +27,7 @@
     --ink: #EDE6DD; --paper: #1D2624; --oat: #141B19; --sand: #26302D; --euca: #3F6B60; --pine: #8FB7A9;
     --muted: #A6B5AF;
   }
+  .hero-butt, .logo .badge svg { color: #FFF8EC; }
 }
 
 * { box-sizing: border-box; }
