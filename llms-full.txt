@@ -193,7 +193,7 @@ Deinen Plan auf dem Handy
 So läuft der erste Besuch
 Ankommen: Frag nach einer Einführung. Viele Gyms zeigen dir die Geräte beim ersten Besuch gratis.
 Aufwärmen: 5 Minuten auf dem Rudergerät, Crosstrainer oder Laufband. So geht’s .
-Trainieren: Der Plan mit 6 Geräten , je 3 Sätze, leichtes Gewicht.
+Trainieren: Der Plan mit 6 Geräten , je 3 Sätze, leichtes Gewicht. Wie es danach weitergeht, steht in Erste Woche im Gym .
 Fertig: Nach rund 45 Minuten bist du durch. Ein kurzes Training ist für den Anfang genau richtig.
 Gym-Angst: was wirklich hilft
 Die Angst vor Blicken, vor falscher Ausführung oder davor, ein Gerät nicht zu verstehen, kennen fast alle. Das hilft:
@@ -795,6 +795,12 @@ FAQ
 Everything important about GymButt, answered briefly.
 What is GymButt?
 GymButt is an iPhone app for strength training. You log sets, weights and reps, and with every workout your avatar Butt earns XP, levels up and unlocks new outfits, hairstyles and items.
+Is GymButt good for beginners?
+Yes, GymButt is made for beginners. The first time you open it, the app asks how much experience you have and whether you train at the gym, at home with dumbbells or with no equipment. Then you get a ready-made first plan; for gym beginners it uses machines that guide the movement. In your first workouts the how-to is open for every exercise, GymButt helps you pick a starting weight and later suggests when to go up.
+What's a good app for gym beginners?
+A good gym app for beginners tells you what to train, shows how the exercises work and helps you stick with it. That's what GymButt does: a ready-made first plan, over 300 exercises with a figure, how-to and common mistakes, a rest timer and an avatar that gets new items with every workout. It's free, with no account and no ads.
+Do I need a workout plan as a beginner?
+Yes, a simple plan helps a lot. Without one you do something different every time and don't see progress. To start, 2 to 3 full-body workouts a week with 5 to 6 exercises are enough. GymButt gives you that plan when you start, and the beginner workout plan guide on gymbutt.ch has one to follow.
 Is GymButt free?
 Yes. Workouts, over 300 exercises, templates, the avatar, streaks and history are free and ad-free. Analytics, the strength check, workout generation, the nutrition profile and all recipes are free too. The optional GymButt Pro subscription adds CoachButt.
 What does GymButt Pro include?
@@ -813,8 +819,6 @@ How does Butt get new items?
 Every workout earns XP. New levels, achievements like a streak record or new personal bests, weekly challenges and the monthly challenge unlock caps, hairstyles, glasses, outfits and fur colors.
 What happens if I take a break?
 Rest days are planned in and don't hurt your streak, and there are freezes too. After several days without any movement Butt gets lazy and slumps on the couch. Levels and items are never lost, and one workout cheers Butt right up.
-Is GymButt good for beginners?
-Yes. There are ready-made beginner workouts with bodyweight, free weights or machines. Every exercise has a figure, short instructions and common mistakes.
 Can I import my data from Strong or Hevy?
 Yes. Import the CSV export from Strong or Hevy in the settings. Imported workouts show up in your history and count toward records and weight suggestions.
 What are Butties?
@@ -827,6 +831,7 @@ Which languages is GymButt available in?
 German and English.
 Who makes GymButt?
 GymButt is developed by Moritz Härri in Switzerland. Contact: gymbutt@outlook.com.
+New to the gym? Start with the beginner workout plan and your first week at the gym .
 Another question? Write to gymbutt@outlook.com .
 Get Butt off the couch
 GymButt is free on the App Store, for iPhone.
@@ -838,7 +843,7 @@ Everything you need at the gym, plus an avatar that makes sure you come back.
 In short
 GymButt logs strength training, cardio and steps and rewards every workout with XP, levels and new items for the avatar Butt. The core features are free, with no account and no ads.
 Train
-Ready-made workouts for beginner, intermediate and pro
+Ready-made workouts for beginners, intermediates and pros
 With bodyweight, free weights or machines
 Over 300 exercises with a figure, instructions and common mistakes
 Muscle figure with primary and secondary muscles per exercise
@@ -949,7 +954,7 @@ You don't need to know everything. You just need to start and show up three time
 In short
 In your first week plan three training days with rest days in between, start with a ready-made beginner workout , log every set and deliberately use light weights. The goal of week one isn't performance, it's making the trip to the gym a habit.
 The day before
-Download GymButt, open Settings and choose your training days , for example Monday, Wednesday and Friday. Then pick a ready-made beginner workout. They come with bodyweight, free weights or machines, depending on what your gym has. Pack water and a towel and put the time in your calendar.
+Download GymButt. The first time you open it, the app asks how new you are to the gym and where you train, then gives you a ready-made first plan ; for beginners it uses machines. Pick your training days too, for example Monday, Wednesday and Friday. Pack water and a towel and put the time in your calendar.
 Monday: first workout
 Do the workout exercise by exercise. Every exercise has a figure, instructions and common mistakes. Start light, 3 sets of 8 to 12 reps, and stop when you notice your form slipping. The rest timer runs on your Lock Screen, so you don't have to keep the app open. Afterwards your Butt earns its first XP.
 Tuesday: rest day
@@ -1224,7 +1229,7 @@ No account · no ads · workouts stay on your iPhone
 Click me!
 +100 XP
 In short
-GymButt is a workout tracker for strength training with over 300 exercises, a rest timer and weight suggestions. On top of that there's Butt: every workout earns XP, a new level and items like caps, hairstyles and fur colors. It keeps you going when motivation runs low.
+GymButt is a gym app for beginners and anyone who wants to stick with it. To start, you get a ready-made first plan for the gym, for home with dumbbells or with no equipment. You also get over 300 exercises with how-tos, a rest timer and weight suggestions. And then there's Butt: every workout earns XP, a new level and items like caps, hairstyles and fur colors. It keeps you going when motivation runs low.
 Three reasons to keep going
 Stress-free at the gym
 Ready-made workouts for beginners to pros, over 300 exercises with instructions, a rest timer on your Lock Screen and the weight to use next time.
@@ -1348,7 +1353,7 @@ Du musst nicht alles wissen. Du musst nur anfangen und dreimal hingehen.
 Kurz gesagt
 Plane in der ersten Woche drei Trainingstage mit Ruhetagen dazwischen, starte mit einem fertigen Training für Anfänger , notiere jeden Satz und nimm bewusst leichte Gewichte. Ziel der ersten Woche ist nicht Leistung, sondern dass der Gang ins Gym zur Gewohnheit wird.
 Vorbereitung am Tag davor
-Lade GymButt, öffne die Einstellungen und wähle deine Trainingstage , zum Beispiel Montag, Mittwoch und Freitag. Wähle dann ein fertiges Training für Anfänger. Es gibt sie mit Eigengewicht, freien Gewichten oder Geräten, je nachdem, was dein Gym hat. Pack Wasser und ein Handtuch ein und leg dir die Zeit in den Kalender.
+Lade GymButt. Beim ersten Öffnen fragt die App, wie neu du im Gym bist und wo du trainierst, und gibt dir einen fertigen ersten Plan , für Einsteiger mit Maschinen. Wähle dazu deine Trainingstage , zum Beispiel Montag, Mittwoch und Freitag. Was du im Gym konkret erwartet, steht in Erstes Mal im Fitnessstudio . Pack Wasser und ein Handtuch ein und leg dir die Zeit in den Kalender.
 Montag: erstes Training
 Mach das Training Übung für Übung. Jede Übung hat eine Figur, eine Anleitung und typische Fehler. Starte mit leichten Gewichten, 3 Sätze mit 8 bis 12 Wiederholungen, und höre auf, wenn du merkst, dass die Technik leidet. Der Pausentimer läuft auf dem Sperrbildschirm, du musst die App nicht offen lassen. Danach bekommt dein Butt die ersten XP.
 Dienstag: Ruhetag
