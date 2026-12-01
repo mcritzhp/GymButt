@@ -3,42 +3,56 @@
   <url>
     <loc>https://gymbutt.ch/anfaenger/30-minuten-workout/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/30-minuten-workout/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/30-minute-gym-workout/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/anfaengerfehler/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/anfaengerfehler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/beginner-gym-mistakes/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/aufwaermen/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/aufwaermen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/warm-up/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/first-time-at-the-gym/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-avatar-butt-blumenkette.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/geraet-besetzt/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/geraet-besetzt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/machine-taken/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/geraete-erklaert/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/geraete-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-machines-explained/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-uebung-saetze-pausentimer.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-training-saetze.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-butties-gruppe.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
@@ -46,62 +60,219 @@
   <url>
     <loc>https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/dumbbell-workout-plan/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/muskelkater/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/muskelkater/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/doms/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/new-years-fitness-resolution/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-avatar-butt-blumenkette.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/po-training/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/po-training/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/glute-workout/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/probetraining/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/probetraining/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-trial-checklist/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/satzpause/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/satzpause/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/rest-between-sets/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-uebung-saetze-pausentimer.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/trainingsplan-geraete/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/trainingsplan-geraete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-machine-workout-plan/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-training-saetze.jpg</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/uebungen-lernen/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/uebungen-lernen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/push-ups-squats-pull-ups/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/wieder-anfangen/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/wieder-anfangen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/getting-back-into-the-gym/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/</loc>
     <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/home-workout-no-equipment/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-de.png</image:loc></image:image>
     <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-de.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/30-minute-gym-workout/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/30-minuten-workout/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/30-minute-gym-workout/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/beginner-gym-mistakes/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/anfaengerfehler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/beginner-gym-mistakes/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/doms/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/muskelkater/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/doms/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/dumbbell-workout-plan/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/kurzhantel-trainingsplan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/dumbbell-workout-plan/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/first-time-at-the-gym/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/erstes-mal-fitnessstudio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/first-time-at-the-gym/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-avatar-butt-blumenkette.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/getting-back-into-the-gym/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/wieder-anfangen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/getting-back-into-the-gym/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/glute-workout/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/po-training/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/glute-workout/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/gym-machine-workout-plan/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/trainingsplan-geraete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-machine-workout-plan/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-training-saetze.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/gym-machines-explained/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/geraete-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-machines-explained/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-uebung-saetze-pausentimer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/gym-trial-checklist/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/probetraining/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/gym-trial-checklist/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/home-workout-no-equipment/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/workout-zuhause-ohne-geraete/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/home-workout-no-equipment/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-training-saetze.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-butties-gruppe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/machine-taken/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/geraet-besetzt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/machine-taken/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/new-years-fitness-resolution/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/neujahrsvorsatz-fitness/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/new-years-fitness-resolution/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-avatar-butt-blumenkette.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/push-ups-squats-pull-ups/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/uebungen-lernen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/push-ups-squats-pull-ups/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/rest-between-sets/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/satzpause/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/rest-between-sets/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-uebung-saetze-pausentimer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gymbutt.ch/en/beginners/warm-up/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/anfaenger/aufwaermen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/beginners/warm-up/"/>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://gymbutt.ch/assets/img/appstore-badge-en.svg</image:loc></image:image>
   </url>
   <url>
     <loc>https://gymbutt.ch/en/compare/</loc>
@@ -157,7 +328,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/gym-app-no-account/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/gym-app-ohne-konto/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/gym-app-no-account/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -165,7 +336,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/gym-motivation/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/gym-motivation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/gym-motivation/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -173,7 +344,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/gymbutt-pro/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/gymbutt-pro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/gymbutt-pro/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -189,7 +360,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/protein-per-day/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/protein-pro-tag/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/protein-per-day/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -197,7 +368,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/streak-with-rest-days/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/streak-mit-ruhetagen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/streak-with-rest-days/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -205,7 +376,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/guides/switch-from-strong-hevy/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/ratgeber/von-strong-hevy-wechseln/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/guides/switch-from-strong-hevy/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
@@ -213,7 +384,7 @@
   </url>
   <url>
     <loc>https://gymbutt.ch/en/imprint/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://gymbutt.ch/impressum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymbutt.ch/en/imprint/"/>
     <image:image><image:loc>https://gymbutt.ch/assets/img/gymbutt-og-en.png</image:loc></image:image>
