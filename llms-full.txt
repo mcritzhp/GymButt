@@ -383,7 +383,7 @@ Aufwärmen in 5 Minuten
 Kurz locker werden, dann ein leichter Satz. Mehr braucht es vor dem Krafttraining nicht.
 Im Training
 Wie lange Pause zwischen den Sätzen?
-Grosse Übungen 2 bis 3 Minuten, Maschinen 60 bis 90 Sekunden, kleine Muskeln 45 bis 60 Sekunden.
+Grosse Übungen 2 bis 3 Minuten, mittlere 1 bis 2 Minuten, kleine 60 bis 90 Sekunden.
 Danach
 Muskelkater: trainieren oder Pause?
 Wann du trotzdem trainieren kannst, wann besser nicht und warum er nichts über den Erfolg sagt.
@@ -589,12 +589,12 @@ Anfänger › Satzpause
 Wie lange Pause zwischen den Sätzen?
 Kurze Antwort: so lange, dass der nächste Satz wieder gut geht. Hier die Zahlen dazu.
 Kurz gesagt
-Pausiere 2 bis 3 Minuten bei grossen Übungen wie Kniebeugen und Kreuzheben, 60 bis 90 Sekunden an Maschinen und 45 bis 60 Sekunden bei kleinen Muskeln wie Bizeps, Schultern seitlich oder Waden.
+Pausiere 2 bis 3 Minuten bei grossen Übungen wie Kniebeugen, Kreuzheben und Beinpresse, 1 bis 2 Minuten bei mittleren wie Latzug oder Brustpresse und 60 bis 90 Sekunden bei kleinen wie Curls, Seitheben oder Wadenheben. Es zählt, wie gross und schwer die Übung ist, nicht das Gerät.
 Die Tabelle
 Übungsart Beispiele Pause
-Grosse Freihantelübungen Kniebeuge, Kreuzheben, Bankdrücken 2–3 Min.
-Maschinen und Kurzhanteln Beinpresse, Latzug, Brustpresse 60–90 s
-Kleine Muskeln Curls, Seitheben, Waden 45–60 s
+Grosse Übungen Kniebeuge, Kreuzheben, Bankdrücken, Beinpresse 2–3 Min.
+Mittlere Übungen Latzug, Rudern, Brustpresse 1–2 Min.
+Kleine Übungen Curls, Seitheben, Waden 60–90 s
 Bauch und Halteübungen Plank, Dead Bug 30–45 s
 Woran du merkst, dass die Pause passt
 Der Atem ist wieder ruhig.
@@ -605,7 +605,7 @@ Mit GymButt
 Nach jedem abgehakten Satz startet in GymButt der Pausentimer, mit passender Pause pro Übung. Er läuft auf dem Sperrbildschirm und in der Dynamic Island weiter, und am Ende kommt ein Gong. Gratis fürs iPhone.
 Häufige Fragen
 Wie lange sollte die Pause zwischen den Sätzen sein?
-Für Anfänger: 60 bis 90 Sekunden an Maschinen, 2 bis 3 Minuten bei grossen Freihantelübungen wie Kniebeugen oder Kreuzheben und 45 bis 60 Sekunden bei kleinen Muskeln wie Bizeps oder Waden.
+2 bis 3 Minuten bei grossen Übungen wie Kniebeugen, Kreuzheben oder Beinpresse, 1 bis 2 Minuten bei mittleren wie Latzug oder Brustpresse und 60 bis 90 Sekunden bei kleinen wie Curls oder Wadenheben. Es zählt, wie gross und schwer die Übung ist, nicht das Gerät.
 Ist eine kurze Satzpause besser für den Muskelaufbau?
 Nein. Zu kurze Pausen kosten Wiederholungen im nächsten Satz. Für Muskelaufbau ist wichtiger, dass du sauber und nahe an der Anstrengungsgrenze trainierst. Die Pause darf so lang sein, dass der nächste Satz wieder gut geht.
 Was mache ich in der Satzpause?
@@ -1248,7 +1248,7 @@ Warm up in 5 minutes
 Loosen up briefly, then one light set. That's all you need before strength training.
 During your workout
 How long to rest between sets?
-Big lifts 2 to 3 minutes, machines 60 to 90 seconds, small muscles 45 to 60 seconds.
+Big lifts 2 to 3 minutes, medium ones 1 to 2 minutes, small ones 60 to 90 seconds.
 The day after
 Sore muscles: train or rest?
 When you can still train, when you'd better not and why DOMS says nothing about your progress.
@@ -1393,12 +1393,12 @@ Beginners › Rest between sets
 How long to rest between sets?
 Short answer: long enough for the next set to go well again. Here are the numbers.
 In short
-Rest 2 to 3 minutes on big lifts like squats and deadlifts, 60 to 90 seconds on machines and 45 to 60 seconds for small muscles like biceps, side delts or calves.
+Rest 2 to 3 minutes on big lifts like squats, deadlifts and leg press, 1 to 2 minutes on medium ones like lat pulldowns or chest press and 60 to 90 seconds on small ones like curls, lateral raises or calf raises. What counts is how big and heavy the exercise is, not the equipment.
 The table
 Type of exercise Examples Rest
-Big free-weight lifts Squat, deadlift, bench press 2–3 min
-Machines and dumbbells Leg press, lat pulldown, chest press 60–90 s
-Small muscles Curls, lateral raises, calves 45–60 s
+Big lifts Squat, deadlift, bench press, leg press 2–3 min
+Medium exercises Lat pulldown, rows, chest press 1–2 min
+Small exercises Curls, lateral raises, calves 60–90 s
 Core and holds Plank, dead bug 30–45 s
 How to tell your rest is right
 Your breathing has calmed down.
@@ -1409,7 +1409,7 @@ With GymButt
 After every set you tick off, GymButt starts the rest timer, with the right rest for each exercise. It keeps running on your Lock Screen and in the Dynamic Island, and a gong sounds at the end. Free for iPhone.
 FAQ
 How long should you rest between sets?
-For beginners: 60 to 90 seconds on machines, 2 to 3 minutes on big free-weight lifts like squats or deadlifts and 45 to 60 seconds for small muscles like biceps or calves.
+2 to 3 minutes on big lifts like squats, deadlifts or leg press, 1 to 2 minutes on medium ones like lat pulldowns or chest press and 60 to 90 seconds on small ones like curls or calf raises. What counts is how big and heavy the exercise is, not the equipment.
 Is shorter rest between sets better for building muscle?
 No. Rest that's too short costs you reps in the next set. For building muscle, it matters more that you train with clean form and close to failure. Rest as long as you need for the next set to go well again.
 What should I do between sets?
