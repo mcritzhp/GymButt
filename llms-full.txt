@@ -174,11 +174,11 @@ GymButt ist gratis im App Store erhältlich, für iPhone.
 ## https://gymbutt.ch/anfaenger/aufwaermen/
 
 Anfänger › Aufwärmen
-Aufwärmen in 5 Minuten
+Richtig aufwärmen in 5 Minuten
 Kurz locker werden, Gelenke bewegen, ein leichter Satz. Mehr braucht es nicht.
 Kurz gesagt
 Vor dem Krafttraining reichen 5 bis 10 Minuten Aufwärmen : 3 Minuten locker Cardio , ein paar dynamische Bewegungen für Schultern, Hüfte und Rücken und ein leichter Aufwärmsatz der ersten Übung. Langes Dehnen vorher ist nicht nötig.
-Das 5-Minuten-Aufwärmen
+Richtig aufwärmen: das 5-Minuten-Programm
 Übung Dauer Wofür
 Rudergerät oder Crosstrainer 3 Min. Puls hoch, Körper warm
 Katze-Kuh 8 Wdh. Rücken
@@ -192,6 +192,8 @@ Weiter mit deinem Plan, zum Beispiel dem Geräte-Plan oder dem Workout zuhause .
 Mit GymButt
 Lässt du dir in GymButt ein Training generieren, kommt das Aufwärmen automatisch an den Anfang und ist in der Dauer eingerechnet. Cardio wie Rudergerät oder Crosstrainer trägst du mit Zeit und Strecke ein. Gratis fürs iPhone.
 Häufige Fragen
+Wie wärme ich mich vor dem Training richtig auf?
+In drei Schritten: zuerst 3 Minuten locker Cardio, bis dir warm ist. Dann ein paar dynamische Bewegungen für Rücken, Hüfte und Schultern. Zum Schluss ein leichter Satz der ersten Übung mit etwa dem halben Gewicht.
 Wie lange sollte man sich vor dem Krafttraining aufwärmen?
 5 bis 10 Minuten reichen: ein paar Minuten locker Cardio, ein paar Bewegungen für die Gelenke und ein leichter Satz der ersten Übung.
 Sollte ich vor dem Training dehnen?
@@ -294,7 +296,7 @@ GymButt ist gratis im App Store erhältlich, für iPhone.
 ## https://gymbutt.ch/anfaenger/geraete-erklaert/
 
 Anfänger › Geräte
-Geräte im Fitnessstudio erklärt
+Geräte im Fitnessstudio richtig benutzen
 Bammel vor den Geräten? Sechs Maschinen, wofür sie sind und wie du sie in drei Sekunden einstellst.
 Kurz gesagt
 Für den Anfang brauchst du im Fitnessstudio sechs Geräte : Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse und Beinbeuger. Die Regel fürs Einstellen: Das bewegte Gelenk liegt auf der Drehachse , die Griffe sind auf Höhe des trainierten Muskels . Im Zweifel hilft das Schild am Gerät oder eine Einführung.
@@ -306,6 +308,18 @@ Latzug Rücken, Bizeps Knie fest unter das Polster. Stange zur Brust ziehen, nic
 Rudern oberer Rücken Brust ans Polster, Arme am Start gestreckt. Dann die Ellbogen nach hinten ziehen.
 Schulterpresse Schultern Sitz so hoch, dass die Griffe am Anfang knapp über den Schultern sind.
 Beinbeuger hintere Oberschenkel Das Knie gehört auf die Drehachse. Meist ist sie farbig markiert.
+Welche Geräte als Anfänger zuerst?
+Fang mit den drei Geräten an, die am meisten Muskeln auf einmal trainieren und kaum etwas falsch machen lassen:
+Beinpresse für Beine und Po
+Brustpresse für Brust, Schultern und Trizeps
+Latzug für Rücken und Bizeps
+Sitzen die drei, kommen Rudern, Schulterpresse und Beinbeuger dazu. Freihanteln und Kabelzug kannst du später lernen. Am Anfang ist eine Maschine, die die Bewegung führt, die sicherere Wahl.
+So benutzt du jedes Gerät richtig
+Erst einstellen, dann Gewicht: Sitzhöhe und Polster so, dass das bewegte Gelenk auf der Drehachse liegt.
+Langsam statt schwungvoll: etwa 2 Sekunden hin, 2 Sekunden zurück. Das Gewicht soll nicht auf den Stapel knallen.
+Gelenke nie ganz durchdrücken: Knie und Ellbogen am Ende leicht gebeugt lassen.
+Ruhig atmen: beim Drücken oder Ziehen aus, beim Zurückgehen ein.
+Danach kurz abwischen: Ein Tuch oder Spray steht in fast jedem Gym bereit.
 Das Gewicht einstellen
 Bei den meisten Maschinen steckst du einen Stift in den Gewichtsblock. Starte leicht: Das Gewicht stimmt, wenn 10 bis 12 Wiederholungen gehen und die letzten zwei anstrengend sind. Notier dir Gewicht und Sitzhöhe, dann geht es beim nächsten Mal schneller.
 Der Kabelzug: ein Gerät für fast alles
@@ -317,6 +331,8 @@ Zu jedem Gerät zeigt GymButt eine Figur mit den trainierten Muskeln, eine Schri
 Häufige Fragen
 Wie stelle ich ein Gerät im Fitnessstudio richtig ein?
 Fast immer gilt: Das Gelenk, das sich bewegt, liegt auf der Drehachse der Maschine, und die Griffe sind auf Höhe des Muskels, den du trainierst. Bei der Brustpresse sind die Griffe auf Brusthöhe, beim Beinbeuger liegt das Knie auf dem farbigen Drehpunkt.
+Wie benutze ich Fitnessgeräte richtig?
+Erst Sitz und Polster einstellen, dann ein leichtes Gewicht stecken. Jede Wiederholung langsam und kontrolliert, etwa 2 Sekunden hin und 2 zurück, ohne die Gelenke am Ende ganz durchzudrücken. Das Gewicht stimmt, wenn 10 bis 12 Wiederholungen gehen und die letzten zwei anstrengend sind.
 Welche Geräte sind für Anfänger am besten?
 Beinpresse, Brustpresse, Latzug, Rudergerät mit Brustpolster, Schulterpresse und Beinbeuger. Sie gibt es in fast jedem Fitnesscenter, sie führen die Bewegung und decken zusammen den ganzen Körper ab.
 Was mache ich, wenn ich ein Gerät nicht verstehe?
@@ -445,10 +461,26 @@ GymButt ist gratis im App Store erhältlich, für iPhone.
 ## https://gymbutt.ch/anfaenger/muskelkater/
 
 Anfänger › Muskelkater
-Muskelkater: trainieren oder Pause?
+Muskelkater: wie lange, und trotzdem trainieren?
 Nach dem ersten Training tut alles weh? Ganz normal. So gehst du damit um.
 Kurz gesagt
 Muskelkater kommt meist 1 bis 2 Tage nach dem Training und ist nach 3 bis 5 Tagen weg. Bei leichtem Muskelkater kannst du trainieren , am besten andere Muskeln. Bei starkem Muskelkater die betroffenen Muskeln schonen. Kein Muskelkater heisst nicht, dass das Training nichts gebracht hat.
+Wie lange dauert Muskelkater? Tag für Tag
+Wann Typisch Training
+Trainingstag noch nichts zu spüren –
+Tag 1 Muskeln werden steif und ziehen andere Muskeln, locker bewegen
+Tag 2–3 am stärksten betroffene Muskeln schonen
+Tag 3–4 wird deutlich weniger leicht wieder möglich
+Tag 5 meist weg normal trainieren
+Muskelkater erst nach 2 oder 3 Tagen?
+Das ist normal. Muskelkater kommt verzögert: Am Trainingstag spürst du oft nichts, am nächsten Morgen zieht es ein bisschen, und am 2. oder 3. Tag ist er am stärksten. Das heisst nicht, dass du am Tag danach etwas falsch gemacht hast.
+Nach 3 Tagen immer noch Muskelkater: trotzdem trainieren?
+Kommt darauf an, wie stark er noch ist:
+Zieht nur noch leicht: Trainieren geht. Nach dem Aufwärmen ist er oft fast weg. Starte mit weniger Gewicht als sonst.
+Jede Bewegung tut weh: Diese Muskeln noch ein bis zwei Tage schonen. Trainiere andere Muskeln, zum Beispiel Oberkörper statt Beine.
+Nach einer Woche nicht besser: Dann ist es wahrscheinlich kein normaler Muskelkater mehr. Siehe Wann zum Arzt?
+Wie lange Pause bei Muskelkater?
+Eine komplette Trainingspause brauchst du nicht. Die betroffenen Muskeln brauchen meist 2 bis 3 Tage , alles andere kannst du normal trainieren. Lockere Bewegung wie Spazieren oder Velofahren hilft mehr als still auf dem Sofa zu liegen. Deshalb ist ein Plan, der nicht jeden Tag die gleichen Muskeln trainiert, für Anfänger ideal, zum Beispiel der Geräte-Plan mit zwei bis drei Trainings pro Woche.
 Leicht oder stark?
 Leicht Stark
 So fühlt es sich an zieht beim Treppensteigen jede Bewegung tut weh
@@ -467,7 +499,13 @@ Häufige Fragen
 Darf ich mit Muskelkater trainieren?
 Bei leichtem Muskelkater ja: Trainiere andere Muskeln oder bewege dich locker, nach dem Aufwärmen ist er oft fast weg. Bei starkem Muskelkater die betroffenen Muskeln schonen, bis es kaum noch zieht.
 Wie lange dauert Muskelkater?
-Er kommt meist 1 bis 2 Tage nach dem Training und ist nach rund 3 bis 5 Tagen weg. Vor allem neue Übungen lösen ihn aus.
+Er kommt meist 1 bis 2 Tage nach dem Training, ist am 2. oder 3. Tag am stärksten und nach rund 3 bis 5 Tagen weg. Vor allem neue Übungen lösen ihn aus.
+Nach 3 Tagen immer noch Muskelkater: trotzdem trainieren?
+Ja, wenn er nur noch leicht zieht: Trainiere andere Muskeln oder die gleichen mit deutlich weniger Gewicht. Tut jede Bewegung noch weh, gönn diesen Muskeln ein bis zwei Tage mehr und bewege dich locker.
+Ist es normal, dass Muskelkater erst nach 2 oder 3 Tagen kommt?
+Ja. Muskelkater kommt verzögert, oft erst nach 24 bis 48 Stunden, und ist am 2. oder 3. Tag am stärksten. Deshalb heisst er im Englischen auch «delayed onset muscle soreness».
+Wie lange Pause bei Muskelkater?
+Für die betroffenen Muskeln meist 2 bis 3 Tage, bis es kaum noch zieht. Andere Muskeln kannst du in der Zeit normal trainieren. Eine komplette Trainingspause brauchst du bei normalem Muskelkater nicht.
 Was hilft gegen Muskelkater?
 Lockere Bewegung wie Spazieren oder Velofahren, genug Schlaf, genug Essen und Zeit. Ein Wundermittel gibt es nicht. Vorbeugen kannst du, indem du am Anfang leicht startest und langsam steigerst.
 Kein Muskelkater: hat das Training nichts gebracht?
@@ -514,7 +552,7 @@ GymButt ist gratis im App Store erhältlich, für iPhone.
 ## https://gymbutt.ch/anfaenger/po-training/
 
 Anfänger › Po und Beine
-Po-Training im Gym
+Po-Übungen im Gym für Anfänger
 Ein Po-Plan für den Einstieg. Mit Freihantel-Variante und einer Variante nur an Maschinen.
 Kurz gesagt
 Die besten Po-Übungen für Anfänger sind Hip Thrust, Rumänisches Kreuzheben und Bulgarische Kniebeuge , ergänzt durch Abduktoren und Kickbacks . Trainiere den Po 2 Mal pro Woche mit je 3 Sätzen à 10 bis 15 Wiederholungen und steigere das Gewicht langsam.
@@ -528,14 +566,31 @@ Kickbacks am Kabel 2 × 12 pro Bein 45 s
 Glute Bridge (zum Schluss) 2 × 15 45 s
 Plan nur an Maschinen
 Wenn dir der Freihantelbereich noch nicht geheuer ist: Hip-Thrust-Maschine, Beinpresse mit den Füssen weit oben, Kickback-Maschine, Abduktoren, Rückenstrecker und Beinbeuger, je 3 Sätze à 10 bis 15. Die Füsse weit oben auf der Beinpresse verlagern die Arbeit von den Oberschenkeln mehr in den Po.
+Hip Thrust richtig ausführen
+Position: Setz dich vor eine Bank, der obere Rücken (unterhalb der Schulterblätter) liegt an der Kante. Die Hantelstange liegt mit Polster in der Hüftfalte.
+Füsse: hüftbreit, so weit vorne, dass die Schienbeine oben senkrecht stehen.
+Hoch: Kinn leicht zur Brust, durch die Fersen drücken und die Hüfte heben, bis Oberkörper und Oberschenkel eine Linie bilden.
+Oben: eine Sekunde den Po fest anspannen. Nicht weiter hoch ins Hohlkreuz.
+Runter: langsam ablassen, bis der Po knapp über dem Boden ist.
+Spürst du es vor allem in den Oberschenkeln, stehen die Füsse zu nah am Po. Im unteren Rücken: Kinn zur Brust und oben weniger weit hoch. Als Einstieg ohne Stange geht die Glute Bridge auf dem Boden.
+Beinpresse für den Po: die Fussposition
+Auf der Beinpresse entscheidet die Fussposition, welcher Muskel mehr arbeitet:
+Füsse Trainiert vor allem
+weit oben, etwas breiter als hüftbreit Po und hintere Oberschenkel
+in der Mitte, schulterbreit ganze Beine
+weit unten, eng vordere Oberschenkel
+Für den Po also Füsse hoch, Fussspitzen leicht nach aussen und so tief gehen, wie der untere Rücken am Polster bleibt. Oben die Knie nicht ganz durchdrücken. Wie die Beinpresse eingestellt wird, steht unter Geräte erklärt .
 Worauf achten?
-Hip Thrust: Oben den Po fest anspannen, Kinn leicht zur Brust, kein Hohlkreuz.
 Rumänisches Kreuzheben: Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken bleibt gerade.
 Bulgarische Kniebeuge: Oberkörper leicht nach vorn, dann arbeitet der Po mehr.
 Für die übrigen Muskeln passt der Geräte-Plan an einem anderen Tag.
 Mit GymButt
 In GymButt kannst du ein Training nur für Po und Beine generieren lassen, mit Maschinen, Freihanteln oder Körpergewicht. Die Muskelkarte zeigt, welche Muskeln diese Woche dran waren. Gratis fürs iPhone.
 Häufige Fragen
+Wie führe ich den Hip Thrust richtig aus?
+Oberer Rücken an der Bank, Füsse hüftbreit und so weit vorne, dass die Schienbeine oben senkrecht stehen. Kinn leicht zur Brust, dann die Hüfte hochdrücken, bis Oberkörper und Oberschenkel eine Linie bilden. Oben den Po kurz fest anspannen, ohne ins Hohlkreuz zu gehen.
+Wo stelle ich die Füsse auf der Beinpresse für den Po hin?
+Weit oben auf die Platte, etwas breiter als hüftbreit, die Fussspitzen leicht nach aussen. Dann so tief gehen, wie der untere Rücken am Polster bleibt. Füsse weit unten trainieren dagegen mehr die vorderen Oberschenkel.
 Welche Übungen sind am besten für den Po?
 Hip Thrust und Glute Bridge, Rumänisches Kreuzheben, Bulgarische Kniebeuge und Ausfallschritte trainieren den grossen Gesässmuskel. Abduktoren-Maschine und Kickbacks kommen für den seitlichen Po dazu.
 Wie oft sollte ich den Po trainieren?
@@ -844,10 +899,26 @@ GymButt is free on the App Store, for iPhone.
 ## https://gymbutt.ch/en/beginners/doms/
 
 Beginners › DOMS
-Sore muscles: train or rest?
+Sore muscles: how long, and train anyway?
 Everything hurts after your first workout? Completely normal. Here's how to deal with it.
 In short
 Muscle soreness (DOMS, delayed onset muscle soreness) usually kicks in 1 to 2 days after your workout and is gone after 3 to 5 days . With mild soreness you can train , ideally other muscles. With severe soreness , rest the affected muscles. No soreness doesn't mean your workout didn't work.
+How long does DOMS last? Day by day
+When Typically Training
+Workout day nothing yet –
+Day 1 muscles get stiff and ache other muscles, move lightly
+Day 2–3 at its worst rest the affected muscles
+Day 3–4 clearly easing light training possible again
+Day 5 usually gone train as normal
+Sore only 2 or 3 days later?
+That's normal. Soreness is delayed: on workout day you often feel nothing, the next morning it aches a little, and on day 2 or 3 it's at its worst. It doesn't mean you did something wrong the day after.
+Still sore after 3 days: work out anyway?
+It depends on how sore you still are:
+Only a slight ache: training is fine. After a warm-up it's often almost gone. Start with less weight than usual.
+Every movement hurts: rest those muscles for one or two more days. Train other muscles, for example upper body instead of legs.
+No better after a week: then it's probably not normal soreness any more. See when to see a doctor .
+How long to rest with sore muscles?
+You don't need a complete break. The affected muscles usually need 2 to 3 days , everything else you can train as normal. Light movement like walking or cycling helps more than lying still on the sofa. That's why a plan that doesn't hit the same muscles every day is ideal for beginners, for example the machine plan with two to three workouts a week.
 Mild or severe?
 Mild Severe
 How it feels aches on the stairs every movement hurts
@@ -866,7 +937,13 @@ FAQ
 Can I work out with sore muscles?
 With mild soreness, yes: train other muscles or move lightly; after the warm-up it's often almost gone. With severe soreness, give the affected muscles a rest until they barely ache.
 How long does DOMS last?
-It usually kicks in 1 to 2 days after your workout and is gone after about 3 to 5 days. New exercises in particular trigger it.
+It usually kicks in 1 to 2 days after your workout, peaks on day 2 or 3 and is gone after about 3 to 5 days. New exercises in particular trigger it.
+Still sore after 3 days: should I work out anyway?
+Yes, if it only aches a little: train other muscles, or the same ones with clearly less weight. If every movement still hurts, give those muscles one or two more days and move lightly.
+Is it normal for soreness to start 2 or 3 days later?
+Yes. Soreness is delayed, often starting 24 to 48 hours later and peaking on day 2 or 3. That's why it's called delayed onset muscle soreness.
+How long should I rest with sore muscles?
+The affected muscles usually need 2 to 3 days until they barely ache. You can train other muscles as normal in the meantime. Normal soreness doesn't need a complete break from training.
 What helps with sore muscles?
 Light movement like walking or cycling, enough sleep, enough food and time. There's no miracle cure. You can prevent it by starting light and progressing slowly.
 No soreness: did my workout not work?
@@ -1009,14 +1086,31 @@ Cable kickbacks 2 × 12 per leg 45 s
 Glute bridge (to finish) 2 × 15 45 s
 Machine-only plan
 If the free-weights area still feels intimidating: hip thrust machine, leg press with your feet high on the platform, glute kickback machine, hip abduction, back extension and leg curl, 3 sets of 10 to 15 each. Placing your feet high on the leg press shifts the work from your thighs more into your glutes.
+How to do a hip thrust
+Setup: sit in front of a bench with your upper back (just below the shoulder blades) on the edge. The barbell rests with a pad in the crease of your hips.
+Feet: hip-width apart, far enough forward that your shins are vertical at the top.
+Up: chin slightly tucked, push through your heels and lift your hips until your torso and thighs form a line.
+Top: squeeze your glutes hard for a second. Don't go higher into an arched back.
+Down: lower slowly until your hips are just above the floor.
+Feel it mostly in your thighs? Your feet are too close to your hips. In your lower back? Tuck your chin and don't go as high at the top. A glute bridge on the floor is the starting point without a bar.
+Leg press for glutes: foot placement
+On the leg press, where you put your feet decides which muscle works more:
+Feet Mainly trains
+high, a bit wider than hip-width glutes and hamstrings
+middle, shoulder-width whole legs
+low, narrow front of the thighs
+For glutes, put your feet high, toes slightly out, and go as low as your lower back stays against the pad. Don't fully lock your knees at the top. How to set up the leg press is in gym machines explained .
 What to watch out for
-Hip thrust: squeeze your glutes hard at the top, chin slightly tucked, don't arch your lower back.
 Romanian deadlift: knees slightly bent, push your hips back, back stays straight.
 Bulgarian split squat: lean your upper body slightly forward, then your glutes do more of the work.
 For the rest of your muscles, do the machine plan on another day.
 With GymButt
 GymButt can generate a workout just for glutes and legs, with machines, free weights or bodyweight. The muscle map shows which muscles you trained this week. Free for iPhone.
 FAQ
+How do I do a hip thrust with proper form?
+Upper back against the bench, feet hip-width apart and far enough forward that your shins are vertical at the top. Tuck your chin slightly, then drive your hips up until your torso and thighs form a line. Squeeze your glutes briefly at the top without arching your lower back.
+Where should I put my feet on the leg press for glutes?
+High on the platform, a bit wider than hip-width, toes turned slightly out. Then go as low as your lower back stays against the pad. Feet low on the platform train the front of your thighs more.
 What are the best exercises for your glutes?
 Hip thrusts and glute bridges, Romanian deadlifts, Bulgarian split squats and lunges train the big glute muscle. The hip abduction machine and kickbacks add work for the side of your glutes.
 How often should I train glutes?
@@ -1082,7 +1176,7 @@ GymButt is free on the App Store, for iPhone.
 ## https://gymbutt.ch/en/beginners/gym-machines-explained/
 
 Beginners › Machines
-Gym machines explained
+How to use gym machines
 Intimidated by the machines? Six machines, what they're for and how to set them up in three seconds.
 In short
 To start with, you need six machines at the gym: leg press, chest press, lat pulldown, row, shoulder press and leg curl. The setup rule: the moving joint lines up with the pivot point , and the handles are level with the muscle you're training . If in doubt, check the sign on the machine or ask for an induction.
@@ -1094,6 +1188,18 @@ Lat pulldown back, biceps Knees firmly under the pad. Pull the bar to your chest
 Row upper back Chest against the pad, arms straight at the start. Then pull your elbows back.
 Shoulder press shoulders Seat high enough that the handles start just above your shoulders.
 Leg curl hamstrings Your knee goes on the pivot point. It's usually marked in color.
+Which machines should beginners start with?
+Start with the three machines that train the most muscles at once and leave little room for mistakes:
+Leg press for legs and glutes
+Chest press for chest, shoulders and triceps
+Lat pulldown for back and biceps
+Once those feel solid, add the row, shoulder press and leg curl. Free weights and cables can come later. At the start, a machine that guides the movement is the safer choice.
+How to use any machine properly
+Adjust first, then the weight: seat height and pads so the moving joint lines up with the pivot point.
+Slow, not swinging: about 2 seconds out, 2 seconds back. The weight shouldn't slam onto the stack.
+Never fully lock your joints: keep knees and elbows slightly bent at the end.
+Breathe steadily: out as you push or pull, in as you return.
+Wipe it down afterwards: almost every gym has a towel or spray ready.
 Setting the weight
 On most machines you put a pin into the weight stack. Start light: the weight is right when you can do 10 to 12 reps and the last two are hard. Note your weight and seat height, so it's quicker next time.
 The cable machine: one station for almost everything
@@ -1103,6 +1209,8 @@ All six machines together make up the workout plan with 6 machines , about 45 mi
 With GymButt
 For every machine, GymButt shows a figure with the muscles trained, step-by-step instructions and the common mistakes. In your first workouts the instructions are already expanded, and the app remembers your weight. Free for iPhone.
 FAQ
+How do I use gym machines properly?
+Adjust the seat and pads first, then pick a light weight. Do each rep slowly and with control, about 2 seconds out and 2 back, without fully locking your joints at the end. The weight is right when you can do 10 to 12 reps and the last two are hard.
 How do I set up a gym machine correctly?
 Almost always: the joint that moves lines up with the machine's pivot point, and the handles are level with the muscle you're training. On the chest press the handles are at chest height, on the leg curl your knee sits on the colored pivot.
 Which gym machines are best for beginners?
@@ -1438,6 +1546,8 @@ Carry on with your plan, for example the machine plan or the home workout . How 
 With GymButt
 When you let GymButt generate a workout, the warm-up is added at the start automatically and included in the duration. You log cardio like the rowing machine or cross trainer with time and distance. Free for iPhone.
 FAQ
+How do I warm up properly before a workout?
+In three steps: first 3 minutes of easy cardio until you feel warm. Then a few dynamic moves for your back, hips and shoulders. Finally one light set of your first exercise with about half the weight.
 How long should you warm up before strength training?
 5 to 10 minutes is enough: a few minutes of easy cardio, a few moves for your joints and one light set of your first exercise.
 Should I stretch before working out?
@@ -1710,7 +1820,7 @@ GymButt is free on the App Store, for iPhone.
 ## https://gymbutt.ch/en/guides/gym-motivation/
 
 Guides › Motivation
-Sticking with the gym
+Gym motivation: how to keep going
 Motivation is a bad training plan. These eight habits work even on tired days.
 In short
 People who stick with it don't rely on motivation but on fixed training days, a small minimum goal and planned rest days . A missed workout isn't a problem as long as the next one happens. Friends and visible progress make it easier.
@@ -1733,6 +1843,8 @@ A check mark in the calendar, a streak or a new item for your avatar: small, imm
 With GymButt
 GymButt is built around these ideas: a weekly plan with rest days, streaks with freezes, reminders only on training days, history with records and Butties groups with friends. For every workout, Butt earns XP and new items like caps, hairstyles and outfits.
 FAQ
+What are the best strategies for gym motivation?
+The strategies that work best don't depend on your mood: fixed training days in your calendar, a minimum goal you can always manage, planned rest days and a training partner. Visible progress, like rising weights or a streak, keeps you going on top of that.
 What should I do when I have no motivation for the gym?
 Don't rely on motivation. Rely on fixed training days and a small minimum goal, for example just 20 minutes. Most of the time you end up training longer. Planned rest days, a training partner and visible progress help too.
 How long does it take for exercise to become a habit?
