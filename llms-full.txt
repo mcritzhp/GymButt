@@ -282,7 +282,7 @@ Oder einfach fragen
 Kein Freihantelbereich?
 Wer sich noch nicht in die Hantelecke traut: Viele Maschinen lassen sich durch eine andere Maschine ersetzen, zum Beispiel Beinpresse durch Hackenschmidt oder Brustpresse durch Butterfly. Und Körpergewicht geht immer, zum Beispiel Liegestütze an der Bank statt Brustpresse.
 Mit GymButt
-In GymButt kannst du jede Übung mitten im Training ersetzen, deine erledigten Sätze bleiben gespeichert. Mit dem nächsten Update kommt «Gerät besetzt?»: ein Tipp auf die Übung, und die App schlägt dir bis zu drei Ersatzübungen für dieselbe Muskelgruppe an einem anderen Gerät vor. Gratis fürs iPhone.
+In GymButt kannst du jede Übung mitten im Training ersetzen, deine erledigten Sätze bleiben gespeichert. Und mit «Gerät besetzt?» unter dem Übungsnamen reicht ein Tipp: Die App schlägt dir bis zu drei Ersatzübungen für dieselbe Muskelgruppe an einem anderen Gerät vor. Gratis fürs iPhone.
 Häufige Fragen
 Was mache ich, wenn im Gym ein Gerät besetzt ist?
 Frag freundlich, wie viele Sätze noch kommen, und ob ihr abwechseln könnt. Oder mach eine Übung, die dieselben Muskeln trainiert: zum Beispiel Goblet Squat statt Beinpresse oder Kurzhantel-Bankdrücken statt Brustpresse.
@@ -538,7 +538,7 @@ Nicht allein: Mit einer Freundin, einem Freund oder einer Gruppe, die sieht, ob 
 Nach einer Pause einfach weitermachen: Eine verpasste Woche? Nächste Woche wieder zwei Trainings, ohne Nachholen.
 Mehr dazu in 8 Tipps zum Dranbleiben und Streak mit Ruhetagen .
 Mit GymButt
-In GymButt zählt jedes Training für deinen Streak, Ruhetage und Joker schützen ihn. In Butties-Gruppen seht ihr, wer diese Woche trainiert hat, ohne Rangliste. Gratis fürs iPhone.
+In GymButt zählt jedes Training für deinen Streak, Ruhetage und Joker schützen ihn. In Butties-Gruppen seht ihr, wer diese Woche trainiert hat, ohne Rangliste. Vom 26. Dezember bis 31. Januar läuft in der App der Neustart 2027 : vier Wochen mit zwei bis drei Trainings pro Woche, und Butt bekommt ein eigenes Stirnband. Gratis fürs iPhone.
 Häufige Fragen
 Warum scheitern Fitness-Vorsätze so oft?
 Meist, weil der Start zu gross ist: fünf Trainings pro Woche, strenge Diät und kein Plan. Nach zwei bis drei Wochen ist die Motivation weg und eine verpasste Woche fühlt sich wie Scheitern an. Kleine, feste Ziele halten länger.
@@ -1410,7 +1410,7 @@ Or just ask
 No free weights?
 Not ready for the free-weights area yet? Many machines can be swapped for another machine, for example the leg press for the hack squat or the chest press for the pec deck. And bodyweight always works, for example incline push-ups on a bench instead of the chest press.
 With GymButt
-In GymButt you can swap any exercise mid-workout, and the sets you've already done stay saved. Coming with the next update: “Equipment taken?”. Tap the exercise and the app suggests up to three substitute exercises for the same muscle group on a different machine. Free for iPhone.
+In GymButt you can swap any exercise mid-workout, and the sets you've already done stay saved. Tap “Equipment taken?” under the exercise name and the app suggests up to three substitute exercises for the same muscle group on a different machine. Free for iPhone.
 FAQ
 What do I do when a machine at the gym is taken?
 Ask nicely how many sets they have left and whether you can take turns. Or do an exercise that trains the same muscles: for example a goblet squat instead of the leg press or a dumbbell bench press instead of the chest press.
@@ -1443,7 +1443,7 @@ Don't go alone: with a friend or a group who can see whether you've trained, you
 After a break, just carry on: missed a week? Next week, two workouts again, no catching up.
 More in 8 tips for sticking with it and streaks with rest days .
 With GymButt
-In GymButt every workout counts towards your streak, and rest days and freezes protect it. In Butties groups you see who trained this week, with no leaderboard. Free for iPhone.
+In GymButt every workout counts towards your streak, and rest days and freezes protect it. In Butties groups you see who trained this week, with no leaderboard. From 26 December to 31 January the app runs Fresh Start 2027 : four weeks with two to three workouts a week, and Butt gets its own headband. Free for iPhone.
 FAQ
 Why do fitness resolutions fail so often?
 Usually because the start is too big: five workouts a week, a strict diet and no plan. After two to three weeks the motivation is gone and one missed week feels like failure. Small, fixed goals last longer.
@@ -2122,7 +2122,17 @@ GymButt is free on the App Store, for iPhone.
 What's new in GymButt
 App versions and changes, newest first.
 In short
-The current version is GymButt 1.1.1 with a new start for beginners : the app asks a few quick questions on first launch and gives you a matching starter plan. Since 1.1.0, GymButt Pro includes CoachButt , and everything else is free. This page lists what each version adds.
+The current version is GymButt 1.1.2 : with "Equipment taken?" you quickly find a substitute exercise in a busy gym, and Fresh Start 2027 runs from 26 December to 31 January. Since 1.1.1, the app asks a few quick questions on first launch and gives you a matching starter plan. Since 1.1.0, GymButt Pro includes CoachButt , and everything else is free. This page lists what each version adds.
+Version 1.1.2 · December 2026
+This update makes starting at the gym easier.
+Equipment taken? One tap during your workout and GymButt suggests up to three exercises for the same muscles. More in machine taken .
+Fresh Start 2027: join from 26 December to 31 January. Four weeks, two to three workouts a week, and Butt gets its own headband. Tips in New Year's fitness resolution .
+Bring someone along: once you have connected as Butties and both worked out, both Butts get a friendship band.
+Easier to find your way: the home screen shows what is planned today and takes you straight to "Start workout". Training days, step goal and reminders live in the weekly plan. History has three views: workouts, muscles and insights.
+Reminders arrive at the time you choose.
+Generate a workout: muscle groups, duration, level and equipment in one compact list, now with "No free-weight area".
+Rest times: 2 minutes for big exercises, at least 60 seconds for small ones.
+New in GymButt Pro: turn screenshots or a video from Instagram and TikTok into a workout template.
 Version 1.1.1 · November 2026
 A new start for everyone who is just getting into the gym.
 Welcome with a starter plan: a few quick questions (such as where you train and how experienced you are) and you get a matching workout right away: on machines, with dumbbells or without equipment.
@@ -2157,7 +2167,7 @@ Getting updates
 The App Store installs new versions automatically if you have automatic updates turned on. This page is extended with every version. Feedback and wishes are welcome at gymbutt@outlook.com.
 FAQ
 Which version of GymButt is current?
-The current version is 1.1.1 from November 2026. It brings a new welcome with a starter plan for beginners.
+The current version is 1.1.2 from December 2026. It brings “Equipment taken?”, Fresh Start 2027 and a clearer home screen.
 Where can I see which version I have?
 In the App Store under your profile in the updates list, or in the app under Settings.
 Get Butt off the couch
