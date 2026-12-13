@@ -439,6 +439,18 @@ Schulterdrücken mit Kurzhanteln 3 × 8–12 90 s
 Ausfallschritte 2 × 8 pro Bein 75 s
 Bizeps-Curls 2 × 10–12 60 s
 Ohne Bank: Bankdrücken am Boden liegend (Floor Press), Rudern mit einer Hand auf dem Stuhl.
+Trainingsplan mit Hantelbank
+Hast du eine Hantelbank, zuhause oder im Gym, wechselst du zwischen zwei Tagen ab: A, B, A in der einen Woche, B, A, B in der nächsten. Am meisten bringt eine verstellbare Bank , die flach und schräg geht.
+Tag Übung Sätze × Wdh.
+A Goblet Squat 3 × 10–12
+A Kurzhantel-Bankdrücken (Bank flach) 3 × 8–12
+A Einarmiges Rudern (Knie und Hand auf der Bank) 3 × 10–12 pro Seite
+A Hip Thrust (Schultern an der Bank) 3 × 10–12
+B Bulgarische Kniebeuge (hinterer Fuss auf der Bank) 2 × 8 pro Bein
+B Schrägbankdrücken (Bank leicht schräg) 3 × 8–12
+B Rudern bäuchlings auf der Schrägbank 3 × 10–12
+B Schulterdrücken im Sitzen (Lehne steil) 3 × 8–12
+Wie der Hip Thrust sauber geht, steht unter Po-Training . Bankdrücken mit der Langhantel kommt später dazu, und dann nur mit Ablage und jemandem, der dich sichert.
 Typische Fehler
 Schwung holen: Bei Curls und Schulterdrücken bleibt der Oberkörper ruhig. Lieber leichter.
 Rundrücken beim Rudern: Rücken lang, Hantel zur Hüfte ziehen, nicht zur Schulter.
@@ -453,6 +465,8 @@ Welche Kurzhanteln brauche ich als Anfänger zuhause?
 Am praktischsten sind verstellbare Kurzhanteln bis etwa 10 bis 20 kg pro Hand. Feste Hanteln gehen auch: Viele Anfängerinnen und Anfänger kommen mit einem leichten Paar (4 bis 6 kg) und einem schweren Paar (8 bis 12 kg) gut durch die ersten Monate.
 Kann man nur mit Kurzhanteln den ganzen Körper trainieren?
 Ja. Mit Kniebeugen, Drücken, Rudern, Schulterdrücken und Ausfallschritten trainierst du alle grossen Muskelgruppen. Eine Bank oder ein stabiler Hocker hilft beim Bankdrücken und Rudern.
+Was kann ich als Anfänger an der Hantelbank trainieren?
+Mit einer Bank und zwei Kurzhanteln gehen Bankdrücken flach und schräg, einarmiges Rudern, Schulterdrücken im Sitzen, Bulgarische Kniebeugen und Hip Thrusts. Das reicht für einen Ganzkörperplan an zwei bis drei Tagen pro Woche.
 Wie schwer sollten die Kurzhanteln sein?
 So schwer, dass die letzten zwei Wiederholungen eines Satzes anstrengend, aber sauber gehen. Für Beine darf es schwerer sein als für Schultern und Arme.
 Hol Butt vom Sofa
@@ -603,10 +617,17 @@ GymButt ist gratis im App Store erhältlich, für iPhone.
 ## https://gymbutt.ch/anfaenger/probetraining/
 
 Anfänger › Probetraining
-Probetraining: Checkliste
+Probetraining: Ablauf und Checkliste
 Morgen Probetraining, vielleicht allein? Mit dieser Liste weisst du, was kommt.
 Kurz gesagt
-Zum Probetraining im Fitnessstudio nimmst du Hallenschuhe, Handtuch, Trinkflasche, Schloss und Ausweis mit. Lass dir die wichtigsten Geräte zeigen , probier einen kurzen Plan an Maschinen aus und unterschreib nichts sofort: Laufzeit und Kündigungsfrist in Ruhe vergleichen.
+Ein Probetraining läuft meist so ab: Anmeldung, Rundgang, Einführung an ein paar Geräten, kurz selbst trainieren, Gespräch zum Abo . Nimm Hallenschuhe, Handtuch, Trinkflasche, Schloss und Ausweis mit, probier einen kurzen Plan an Maschinen aus und unterschreib nichts sofort: Laufzeit und Kündigungsfrist in Ruhe vergleichen.
+So läuft ein Probetraining ab
+Anmeldung: Am Empfang zeigst du deinen Ausweis und füllst oft ein kurzes Formular aus, manchmal mit ein paar Fragen zu deiner Gesundheit.
+Rundgang: Jemand vom Team zeigt dir Garderobe, Trainingsfläche und Kursräume.
+Einführung an den Geräten: Du lernst ein paar Maschinen kennen, wie du den Sitz einstellst und welches Gewicht für den Anfang passt. Welche Geräte das meist sind, steht unter Geräte erklärt .
+Selbst trainieren: Oft darfst du danach allein weitermachen. 30 bis 45 Minuten reichen, mehr musst du nicht beweisen.
+Gespräch zum Abo: Zum Schluss bekommst du ein Angebot. Nimm es mit nach Hause, statt sofort zu unterschreiben.
+Nicht jedes Studio macht alle Schritte. Manche geben dir nur einen Tagespass ohne Einführung. Frag bei der Anmeldung einfach, ob jemand dir die Geräte zeigt.
 Einpacken
 Saubere Hallenschuhe und Sportkleidung
 Handtuch und Trinkflasche
@@ -629,6 +650,8 @@ Nimm GymButt schon zum Probetraining mit: Die App gibt dir beim ersten Start ein
 Häufige Fragen
 Was passiert bei einem Probetraining im Fitnessstudio?
 Meist zeigt dir jemand vom Team die Räume und die wichtigsten Geräte, manchmal mit einem kurzen Training. Danach kannst du oft allein weitertrainieren und bekommst ein Angebot für ein Abo.
+Wie lange dauert ein Probetraining?
+Plane etwa 60 bis 90 Minuten ein: Anmeldung und Rundgang, Einführung an ein paar Geräten, ein kurzes eigenes Training und am Schluss das Gespräch zum Abo.
 Was nehme ich zum Probetraining mit?
 Hallenschuhe, Sportkleidung, Handtuch, Trinkflasche, ein Schloss für den Spind und einen Ausweis. Viele Studios wollen ihn bei der Anmeldung sehen.
 Kann ich ein Probetraining allein machen?
@@ -799,7 +822,7 @@ Anfänger › Zuhause
 Workout zuhause ohne Geräte
 Sechs Übungen, nur mit Körpergewicht, rund 30 Minuten. Für alle, die (noch) nicht ins Gym wollen.
 Kurz gesagt
-Ein gutes Anfänger-Workout für zuhause ohne Geräte besteht aus Kniebeugen, Ausfallschritten, Glute Bridge, Liegestützen, Superman und Plank , je 3 Sätze . Das trainiert Beine, Po, Brust, Rücken und Bauch in rund 30 Minuten . Mach es 3 Mal pro Woche.
+Ein gutes Anfänger-Workout für zuhause ohne Geräte besteht aus Kniebeugen, Ausfallschritten, Glute Bridge, Liegestützen, Superman und Plank , je 3 Sätze . Das trainiert Beine, Po, Brust, Rücken und Bauch in rund 30 Minuten . Mach es 3 Mal pro Woche. Das Workout ist kostenlos , du brauchst weder Abo noch Geräte.
 Das Workout
 Übung Sätze × Wdh. Pause
 Kniebeugen 3 × 12–15 60 s
@@ -818,6 +841,14 @@ Liegestütze Hände auf Tisch oder Wand Füsse erhöht
 Plank auf den Knien ein Bein anheben
 So steigerst du dich
 Schaffst du in allen Sätzen die obere Zahl, mach beim nächsten Mal 2 Wiederholungen mehr oder nimm die schwerere Variante. Nach ein paar Wochen kannst du auf den Kurzhantel-Plan wechseln oder ins Gym zum Geräte-Plan .
+Home Gym für Anfänger: was du wirklich brauchst
+Wird dir das Körpergewicht zu leicht, kauf nicht gleich alles auf einmal. In dieser Reihenfolge bringt jedes Teil am meisten:
+Matte: für Plank, Glute Bridge und alles am Boden.
+Widerstandsbänder: kleine Bänder für Po und Hüfte, lange Bänder fürs Rudern. Günstig und braucht kaum Platz.
+Verstellbare Kurzhanteln: ersetzen einen ganzen Ständer voller Hanteln. Was du damit trainierst, steht im Kurzhantel-Trainingsplan .
+Hantelbank, am besten verstellbar: damit gehen Bankdrücken, Rudern, Hip Thrust und Bulgarische Kniebeugen besser.
+Klimmzugstange für den Türrahmen: nur, wenn der Rahmen stabil ist.
+Laufband, Multistation oder grosse Maschinen brauchst du am Anfang nicht. Willst du später schwerer trainieren, ist ein Gym oft günstiger als ein voll ausgestattetes Home Gym.
 Mit GymButt
 Wer beim ersten Start «Ohne Geräte» wählt, bekommt in GymButt ein fertiges Körpergewicht-Training. Jede Übung hat eine Figur und eine Anleitung, der Halte-Timer zählt die Plank-Sekunden mit und Butt bekommt für jedes Training XP. Gratis fürs iPhone, ohne Konto.
 Häufige Fragen
@@ -827,6 +858,8 @@ Wie oft sollte ich zuhause trainieren?
 Drei Mal pro Woche den ganzen Körper, mit einem Ruhetag dazwischen. An den anderen Tagen reicht ein Spaziergang.
 Was brauche ich für ein Workout zuhause?
 Etwas Platz, eine Matte oder einen Teppich und eine Wand. Für Liegestütze an der Erhöhung reicht ein stabiler Tisch oder die Sofalehne.
+Brauche ich als Anfänger ein Home Gym?
+Nein. Für den Anfang reicht dieses Workout mit Körpergewicht. Wenn es zu leicht wird, lohnen sich zuerst eine Matte, Widerstandsbänder und verstellbare Kurzhanteln. Eine Hantelbank kommt danach, grosse Maschinen brauchst du nicht.
 Was mache ich, wenn ich keinen Liegestütz schaffe?
 Mach sie erhöht, mit den Händen auf einem Tisch, einer Bank oder an der Wand. Je höher die Hände, desto leichter. Senk die Höhe Woche für Woche, bis es am Boden klappt.
 Hol Butt vom Sofa
@@ -970,6 +1003,18 @@ Dumbbell shoulder press 3 × 8–12 90 s
 Lunges 2 × 8 per leg 75 s
 Biceps curls 2 × 10–12 60 s
 No bench: do the press lying on the floor (floor press) and the row with one hand on a chair.
+Dumbbell and bench workout plan
+If you have a weight bench, at home or at the gym, alternate between two days: A, B, A one week, B, A, B the next. An adjustable bench that goes flat and incline gives you the most options.
+Day Exercise Sets × reps
+A Goblet squat 3 × 10–12
+A Dumbbell bench press (flat) 3 × 8–12
+A One-arm row (knee and hand on the bench) 3 × 10–12 per side
+A Hip thrust (shoulders against the bench) 3 × 10–12
+B Bulgarian split squat (back foot on the bench) 2 × 8 per leg
+B Incline dumbbell press (bench slightly inclined) 3 × 8–12
+B Chest-supported row (face down on the incline bench) 3 × 10–12
+B Seated shoulder press (backrest upright) 3 × 8–12
+How to do a clean hip thrust is in the glute workout . Barbell bench press comes later, and then only with a rack and someone spotting you.
 Common mistakes
 Swinging: keep your upper body still on curls and shoulder presses. Go lighter instead.
 Rounded back on rows: keep your back long and pull the dumbbell to your hip, not your shoulder.
@@ -984,6 +1029,8 @@ Which dumbbells do I need as a beginner at home?
 Adjustable dumbbells up to about 10 to 20 kg (20 to 45 lb) per hand are the most practical. Fixed dumbbells work too: many beginners get through the first months with one light pair (4 to 6 kg, about 10 to 15 lb) and one heavy pair (8 to 12 kg, about 20 to 25 lb).
 Can you train your whole body with just dumbbells?
 Yes. With squats, presses, rows, shoulder presses and lunges you train all the major muscle groups. A bench or a sturdy stool helps for bench presses and rows.
+What can a beginner train on a weight bench?
+With a bench and two dumbbells you can do flat and incline presses, one-arm rows, seated shoulder presses, Bulgarian split squats and hip thrusts. That is enough for a full-body plan two to three days a week.
 How heavy should my dumbbells be?
 Heavy enough that the last two reps of a set are hard but clean. Your legs can handle more weight than your shoulders and arms.
 Get Butt off the couch
@@ -1223,10 +1270,17 @@ GymButt is free on the App Store, for iPhone.
 ## https://gymbutt.ch/en/beginners/gym-trial-checklist/
 
 Beginners › Gym trial
-Gym trial: checklist
+Gym trial: what happens and checklist
 Trial session tomorrow, maybe on your own? With this list you'll know what's coming.
 In short
-For a gym trial, bring indoor trainers, a towel, a water bottle, a padlock and photo ID . Ask them to show you the main machines , try a short plan on machines and don't sign anything straight away: compare contract length and notice period in peace.
+A gym trial usually goes like this: sign-in, tour, induction on a few machines, a short workout of your own, membership talk . Bring indoor trainers, a towel, a water bottle, a padlock and photo ID , try a short plan on machines and don't sign anything straight away: compare contract length and notice period in peace.
+What happens at a gym trial
+Sign-in: At the front desk you show your ID and often fill in a short form, sometimes with a few health questions.
+Tour: Someone from the team shows you the changing rooms, the gym floor and the class studios.
+Machine induction: You get to know a few machines, how to adjust the seat and which weight suits you to start. Which machines these usually are is in gym machines explained .
+Train on your own: Often you can carry on alone afterwards. 30 to 45 minutes is plenty, you don't have to prove anything.
+Membership talk: At the end you get an offer. Take it home instead of signing straight away.
+Not every gym does all the steps. Some just give you a day pass without an induction. When you sign in, simply ask whether someone will show you the machines.
 What to bring
 Clean indoor trainers and gym clothes
 Towel and water bottle
@@ -1249,6 +1303,8 @@ Take GymButt to your trial session: on first launch the app gives you a plan for
 FAQ
 What happens at a gym trial session?
 Usually someone from the team shows you around and explains the most important machines, sometimes with a short workout. Afterwards you can often keep training on your own and you'll get a membership offer.
+How long does a gym trial session take?
+Plan for about 60 to 90 minutes: sign-in and tour, an induction on a few machines, a short workout of your own and the membership talk at the end.
 What should I bring to a gym trial?
 Indoor trainers, gym clothes, a towel, a water bottle, a padlock for the locker and a photo ID. Many gyms want to see it when you sign in.
 Can I do a gym trial alone?
@@ -1264,7 +1320,7 @@ Beginners › At home
 Home workout, no equipment
 Six exercises, bodyweight only, about 30 minutes. For everyone who doesn't want to go to the gym (yet).
 In short
-A good beginner home workout with no equipment consists of squats, lunges, glute bridges, push-ups, supermans and planks , 3 sets each. That trains legs, glutes, chest, back and core in about 30 minutes . Do it 3 times a week.
+A good beginner home workout with no equipment consists of squats, lunges, glute bridges, push-ups, supermans and planks , 3 sets each. That trains legs, glutes, chest, back and core in about 30 minutes . Do it 3 times a week. The workout is free : no membership, no equipment.
 The workout
 Exercise Sets × reps Rest
 Squats 3 × 12–15 60 s
@@ -1283,6 +1339,14 @@ Push-ups hands on a table or wall feet elevated
 Plank on your knees lift one leg
 How to progress
 Once you hit the top number in every set, do 2 more reps next time or switch to the harder variation. After a few weeks you can move on to the dumbbell plan or go to the gym for the machine plan .
+Home gym for beginners: what you actually need
+Once bodyweight gets too easy, don't buy everything at once. In this order, each piece adds the most:
+Mat: for planks, glute bridges and everything on the floor.
+Resistance bands: small loops for glutes and hips, long bands for rows. Cheap and they take up almost no space.
+Adjustable dumbbells: they replace a whole rack. What to train with them is in the dumbbell workout plan .
+Weight bench, ideally adjustable: makes bench presses, rows, hip thrusts and Bulgarian split squats easier to do well.
+Doorway pull-up bar: only if the door frame is sturdy.
+You don't need a treadmill, a multi-gym or big machines at the start. If you want to train heavier later, a gym is often cheaper than a fully equipped home gym.
 With GymButt
 Pick “No equipment” on first launch and GymButt gives you a ready-made bodyweight workout. Every exercise has a figure and instructions, the hold timer counts your plank seconds and Butt earns XP for every workout. Free for iPhone, no account.
 FAQ
@@ -1292,6 +1356,8 @@ How often should I work out at home?
 Three full-body workouts a week, with a rest day in between. On the other days, a walk is enough.
 What do I need for a home workout?
 A bit of space, a mat or a rug and a wall. For incline push-ups, a sturdy table or the arm of the sofa is enough.
+Do I need a home gym as a beginner?
+No. This bodyweight workout is enough to start. When it gets too easy, a mat, resistance bands and adjustable dumbbells are worth it first. A weight bench comes next, and you don't need big machines.
 What if I can't do a single push-up?
 Do them on an incline, with your hands on a table, a bench or against the wall. The higher your hands, the easier. Lower the height week by week until you can do them on the floor.
 Get Butt off the couch
