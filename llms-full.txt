@@ -19,7 +19,7 @@ Key facts:
 - [Home](https://gymbutt.ch/en/): overview of the app
 - [Features](https://gymbutt.ch/en/features/): full feature list, free vs. Pro
 - [FAQ](https://gymbutt.ch/en/faq/): price, account, privacy, Android, import, Butties
-- [GymButt vs. Strong vs. Hevy](https://gymbutt.ch/en/compare/): comparison of gym apps
+- [GymButt vs. Strong, Hevy and GymPsycho](https://gymbutt.ch/en/compare/): comparison of gym apps
 
 ## Official images
 
@@ -71,7 +71,7 @@ A section with workout plans and tips for gym beginners. All plans are available
 - [Start](https://gymbutt.ch/)
 - [Funktionen](https://gymbutt.ch/funktionen/)
 - [Häufige Fragen](https://gymbutt.ch/faq/)
-- [Vergleich GymButt, Strong, Hevy](https://gymbutt.ch/vergleich/)
+- [Vergleich GymButt, Strong, Hevy, GymPsycho](https://gymbutt.ch/vergleich/)
 - [Trainingsplan für Anfänger](https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/)
 - [Protein pro Tag](https://gymbutt.ch/ratgeber/protein-pro-tag/)
 - [Im Gym dranbleiben](https://gymbutt.ch/ratgeber/gym-motivation/)
@@ -300,7 +300,7 @@ Geräte im Fitnessstudio richtig benutzen
 Bammel vor den Geräten? Sechs Maschinen, wofür sie sind und wie du sie in drei Sekunden einstellst.
 Kurz gesagt
 Für den Anfang brauchst du im Fitnessstudio sechs Geräte : Beinpresse, Brustpresse, Latzug, Rudern, Schulterpresse und Beinbeuger. Die Regel fürs Einstellen: Das bewegte Gelenk liegt auf der Drehachse , die Griffe sind auf Höhe des trainierten Muskels . Im Zweifel hilft das Schild am Gerät oder eine Einführung.
-Die 6 Geräte
+Die 6 Geräte im Überblick
 Gerät So stellst du es ein
 Beinpresse Oberschenkel, Po Füsse schulterbreit. Knie oben nie ganz durchdrücken, unten nur so tief, wie der Rücken am Polster bleibt.
 Brustpresse Brust, Trizeps Sitz so einstellen, dass die Griffe auf Höhe der Brust sind, nicht beim Hals.
@@ -314,6 +314,38 @@ Beinpresse für Beine und Po
 Brustpresse für Brust, Schultern und Trizeps
 Latzug für Rücken und Bizeps
 Sitzen die drei, kommen Rudern, Schulterpresse und Beinbeuger dazu. Freihanteln und Kabelzug kannst du später lernen. Am Anfang ist eine Maschine, die die Bewegung führt, die sicherere Wahl.
+Jedes Gerät richtig einstellen: Anleitung
+Die Verstellhebel für Sitz, Lehne und Polster sind oft gelb oder farbig markiert. So gehst du bei den sechs Geräten vor:
+Beinpresse einstellen
+Sitz: Rücken und Po liegen ganz an der Lehne. Am Start sind die Knie etwa im rechten Winkel.
+Füsse: schulterbreit in der Mitte der Platte, die ganze Sohle steht auf. Die Knie zeigen in Richtung der Fussspitzen.
+Bewegung: Platte wegdrücken, oben die Knie leicht gebeugt lassen, langsam zurück. Hat das Gerät einen Sicherungshebel, löst du ihn erst, wenn du Druck auf der Platte hast.
+Häufiger Fehler: so tief gehen, dass sich der Po vom Polster hebt, oder die Knie nach innen fallen lassen.
+Brustpresse einstellen
+Sitz: so hoch, dass die Griffe auf Höhe der Brustmitte sind.
+Rücken: Schulterblätter nach hinten unten ziehen, Rücken und Kopf an die Lehne.
+Bewegung: Griffe nach vorn drücken, die Ellbogen am Ende leicht gebeugt lassen, langsam zurück, bis die Hände neben der Brust sind.
+Häufiger Fehler: Sitz zu tief. Dann sind die Griffe beim Hals und die Schultern arbeiten statt der Brust.
+Latzug einstellen
+Polster: so tief, dass die Oberschenkel fest darunter sitzen und die Füsse flach am Boden stehen.
+Griff: etwas breiter als schulterbreit, Handflächen nach vorn. Greif die Stange im Stehen und setz dich dann hin.
+Bewegung: Oberkörper leicht nach hinten, Stange zur oberen Brust ziehen, die Ellbogen gehen Richtung Hüfte. Langsam zurück, bis die Arme fast gestreckt sind.
+Häufiger Fehler: die Stange in den Nacken ziehen oder mit Schwung aus dem Oberkörper arbeiten.
+Rudermaschine einstellen
+Sitz: so hoch, dass das Polster an der Brust liegt und du die Griffe auf Höhe der unteren Brust zu dir ziehst.
+Brustpolster: so weit weg, dass du die Griffe mit gestreckten Armen gerade erreichst.
+Bewegung: Ellbogen nah am Körper nach hinten ziehen, Schulterblätter zusammen, langsam zurück.
+Häufiger Fehler: die Brust vom Polster lösen und sich nach hinten lehnen.
+Schulterpresse einstellen
+Sitz: so hoch, dass die Griffe am Start auf Schulterhöhe oder knapp darüber sind.
+Rücken: ganz an die Lehne, Füsse fest am Boden, Bauch leicht anspannen.
+Bewegung: nach oben drücken, die Ellbogen oben leicht gebeugt lassen, langsam zurück bis auf Schulterhöhe.
+Häufiger Fehler: ins Hohlkreuz gehen, weil das Gewicht zu schwer ist.
+Beinbeuger einstellen
+Lehne: so, dass die Kniekehle an der Sitzkante liegt und das Knie auf Höhe der Drehachse ist.
+Polster: Das untere Polster liegt knapp über der Ferse, das obere fest auf den Oberschenkeln knapp über dem Knie.
+Bewegung: Fersen Richtung Po ziehen, kurz halten, langsam zurück.
+Häufiger Fehler: mit Schwung arbeiten oder den Po vom Sitz heben.
 So benutzt du jedes Gerät richtig
 Erst einstellen, dann Gewicht: Sitzhöhe und Polster so, dass das bewegte Gelenk auf der Drehachse liegt.
 Langsam statt schwungvoll: etwa 2 Sekunden hin, 2 Sekunden zurück. Das Gewicht soll nicht auf den Stapel knallen.
@@ -322,10 +354,31 @@ Ruhig atmen: beim Drücken oder Ziehen aus, beim Zurückgehen ein.
 Danach kurz abwischen: Ein Tuch oder Spray steht in fast jedem Gym bereit.
 Das Gewicht einstellen
 Bei den meisten Maschinen steckst du einen Stift in den Gewichtsblock. Starte leicht: Das Gewicht stimmt, wenn 10 bis 12 Wiederholungen gehen und die letzten zwei anstrengend sind. Notier dir Gewicht und Sitzhöhe, dann geht es beim nächsten Mal schneller.
+Die Zahlen: Je nach Hersteller sind es Kilogramm, Pfund oder nur Stufen. Die gleiche Zahl fühlt sich an zwei Geräten verschieden schwer an.
+Kleine Schritte: Manche Geräte haben oben am Block einen Hebel oder ein Zusatzgewicht für halbe Schritte.
+Geräte mit Scheiben: Hier steckst du Hantelscheiben auf. Auf beiden Seiten gleich viel, und nach dem Training räumst du sie zurück.
+Wie heissen die Geräte im Fitnessstudio?
+Viele Geräte sind auf Englisch angeschrieben. Die wichtigsten Namen und was sie trainieren:
+Gerät Trainiert
+Beinpresse Leg Press Oberschenkel, Po
+Beinstrecker Leg Extension vordere Oberschenkel
+Beinbeuger Leg Curl hintere Oberschenkel
+Abduktoren-Maschine Abduktor, Hip Abduction seitlicher Po
+Adduktoren-Maschine Adduktor, Hip Adduction Innenseite der Oberschenkel
+Wadenmaschine Calf Raise Waden
+Rückenstrecker Hyperextension unterer Rücken, Po
+Brustpresse Chest Press Brust, Trizeps
+Butterfly Pec Deck, Fly-Maschine Brust
+Latzug Lat Pulldown Rücken, Bizeps
+Rudermaschine Seated Row oberer Rücken
+Schulterpresse Shoulder Press Schultern
+Bauchmaschine Ab Crunch Bauch
+Kabelzug Kabelturm, Cable je nach Übung
+Multipresse Smith Machine geführte Langhantel, etwa für Kniebeugen
 Der Kabelzug: ein Gerät für fast alles
 Am Kabelzug (Kabelturm) stellst du die Rolle hoch oder tief und wählst einen Griff. Damit gehen Rudern, Bizeps, Trizeps, Face Pulls, Kickbacks und Bauch. Praktisch, wenn das Gym voll ist. Mehr unter Gerät besetzt .
 Mit diesen Geräten trainieren
-Alle sechs Geräte zusammen ergeben den Trainingsplan mit 6 Geräten , rund 45 Minuten für den ganzen Körper. Welche Fehler Anfänger an den Geräten oft machen, steht unter Anfängerfehler .
+Alle sechs Geräte zusammen ergeben den Trainingsplan mit 6 Geräten , rund 45 Minuten für den ganzen Körper. Welche Fehler Anfänger an den Geräten oft machen, steht unter Anfängerfehler . Wie du auf der Beinpresse mehr den Po trainierst, zeigt das Po-Training . Lass dir die Geräte beim ersten Besuch zeigen: Eine Einführung gehört meist zum Probetraining .
 Mit GymButt
 Zu jedem Gerät zeigt GymButt eine Figur mit den trainierten Muskeln, eine Schritt-für-Schritt-Anleitung und die typischen Fehler. In deinen ersten Trainings ist die Anleitung schon aufgeklappt, und die App merkt sich dein Gewicht. Gratis fürs iPhone.
 Häufige Fragen
@@ -335,6 +388,12 @@ Wie benutze ich Fitnessgeräte richtig?
 Erst Sitz und Polster einstellen, dann ein leichtes Gewicht stecken. Jede Wiederholung langsam und kontrolliert, etwa 2 Sekunden hin und 2 zurück, ohne die Gelenke am Ende ganz durchzudrücken. Das Gewicht stimmt, wenn 10 bis 12 Wiederholungen gehen und die letzten zwei anstrengend sind.
 Welche Geräte sind für Anfänger am besten?
 Beinpresse, Brustpresse, Latzug, Rudergerät mit Brustpolster, Schulterpresse und Beinbeuger. Sie gibt es in fast jedem Fitnesscenter, sie führen die Bewegung und decken zusammen den ganzen Körper ab.
+Wie hoch stelle ich den Sitz ein?
+So, dass die Griffe auf Höhe des Muskels sind, den du trainierst: bei der Brustpresse auf Höhe der Brustmitte, bei der Schulterpresse auf Schulterhöhe oder knapp darüber. Bei Beingeräten liegt das Knie auf Höhe der Drehachse. Merk dir die Zahl am Sitz, dann geht es beim nächsten Mal schneller.
+Was bedeuten die Zahlen auf dem Gewichtsblock?
+Je nach Hersteller sind es Kilogramm, Pfund oder nur Stufen. Weil jedes Gerät anders übersetzt ist, fühlt sich die gleiche Zahl an zwei Geräten verschieden schwer an. Vergleiche darum nur die Zahlen am gleichen Gerät.
+Wie heissen die Geräte für die Beine im Gym?
+Beinpresse, Beinstrecker (Leg Extension), Beinbeuger (Leg Curl), Abduktoren- und Adduktoren-Maschine und Wadenmaschine. Für Po und unteren Rücken kommt der Rückenstrecker dazu.
 Was mache ich, wenn ich ein Gerät nicht verstehe?
 Schau auf das Schild am Gerät, dort ist meist die Bewegung abgebildet. Oder frag das Personal: In den meisten Gyms und Fitnesscentern gehört eine Geräteeinführung dazu. Niemand erwartet, dass du alles schon kennst.
 Hol Butt vom Sofa
@@ -582,6 +641,24 @@ Woche Trainings Ziel
 3 3 Ein Training mehr. Hier geben die meisten auf, du nicht.
 4 3 Routine. Das Gym ist jetzt dein Gym.
 Als Plan passt der Geräte-Plan im Gym oder das Workout ohne Geräte zuhause.
+Den Vorsatz richtig formulieren
+Ein Vorsatz hält eher, wenn er sagt, was du tust, statt was du lässt. In einer Studie mit über 1000 Teilnehmenden sagten nach einem Jahr 59 Prozent derjenigen, die sich etwas Neues vorgenommen hatten, sie hätten durchgehalten. Bei denen, die etwas vermeiden oder aufgeben wollten, waren es 47 Prozent.
+Vage Besser
+«Mehr Sport machen» «Montag und Donnerstag um 18 Uhr ins Gym»
+«Abnehmen» «Zehn Trainings bis Ende Januar»
+«Nicht mehr so faul sein» «Nach der Arbeit direkt ins Gym, die Tasche packe ich am Vorabend»
+«Fit werden» «In vier Wochen kenne ich meine sechs Geräte auswendig»
+Die erste Woche im Gym: was du konkret machst
+Vor dem ersten Training: Tasche packen und zwei feste Termine in den Kalender eintragen.
+Training 1: Nutze die Einführung oder ein Probetraining und lass dir die sechs wichtigsten Geräte zeigen. Leichtes Gewicht, zwei Sätze pro Gerät reichen.
+Training 2: Gleiche Geräte, gleiche Reihenfolge. Notier dir Gewicht und Sitzhöhe.
+Dazwischen: Mindestens ein Ruhetag. Muskelkater am zweiten Tag ist normal.
+Wie der erste Besuch abläuft und was in die Tasche gehört, steht unter Erstes Mal im Fitnessstudio .
+Das Gym ist im Januar voll: so kommst du trotzdem durch
+Andere Zeiten: Am vollsten ist es meist Montag bis Mittwoch zwischen 17 und 20 Uhr. Früher Nachmittag, später Abend und Wochenendvormittage sind ruhiger.
+Gerät besetzt: Nimm das nächste Gerät im Plan und komm später zurück. Ersatzübungen stehen unter Gerät besetzt .
+Wenig Zeit: An vollen Tagen reicht das 30-Minuten-Workout .
+Niemand schaut dir zu: Im Januar sind viele neu, und die meisten sind mit sich selbst beschäftigt.
 5 Regeln, die wirklich helfen
 Feste Tage: «Montag und Donnerstag nach der Arbeit» statt «wenn ich Zeit habe».
 Kleine Ziele: Trainings zählen, nicht Kilos auf der Waage.
@@ -589,6 +666,8 @@ Ruhetage gehören dazu: Muskeln wachsen in der Pause. Ein Ruhetag ist kein verpa
 Nicht allein: Mit einer Freundin, einem Freund oder einer Gruppe, die sieht, ob du trainiert hast, gehst du eher hin.
 Nach einer Pause einfach weitermachen: Eine verpasste Woche? Nächste Woche wieder zwei Trainings, ohne Nachholen.
 Mehr dazu in 8 Tipps zum Dranbleiben und Streak mit Ruhetagen .
+Wenn du im Februar eine Woche verpasst
+Das passiert fast allen und ist kein Scheitern. In einer Studie zur Gewohnheitsbildung (Lally et al., 2010) hat ein einzelner ausgelassener Tag die Gewohnheit nicht gestört. Steig mit zwei Trainings wieder ein, nimm etwas weniger Gewicht als zuletzt und hol nichts nach. Nach einer längeren Pause hilft Wieder anfangen .
 Mit GymButt
 In GymButt zählt jedes Training für deinen Streak, Ruhetage und Joker schützen ihn. In Butties-Gruppen seht ihr, wer diese Woche trainiert hat, ohne Rangliste. Vom 26. Dezember bis 31. Januar läuft in der App der Neustart 2027 : vier Wochen mit zwei bis drei Trainings pro Woche, und Butt bekommt ein eigenes Stirnband. Gratis fürs iPhone.
 Häufige Fragen
@@ -596,19 +675,26 @@ Warum scheitern Fitness-Vorsätze so oft?
 Meist, weil der Start zu gross ist: fünf Trainings pro Woche, strenge Diät und kein Plan. Nach zwei bis drei Wochen ist die Motivation weg und eine verpasste Woche fühlt sich wie Scheitern an. Kleine, feste Ziele halten länger.
 Wie oft sollte ich im Januar trainieren?
 Starte mit 2 Trainings pro Woche in den ersten zwei Wochen und geh dann auf 3. So hast du nach vier Wochen zehn Trainings geschafft, ohne dich zu überfordern.
+Reichen 2 Trainings pro Woche?
+Ja. Die WHO empfiehlt Erwachsenen Krafttraining für alle grossen Muskelgruppen an mindestens zwei Tagen pro Woche. Zwei feste Trainings, die du wirklich machst, bringen mehr als fünf geplante.
 Wann ist das Gym im Januar am vollsten?
 Meist Montag bis Mittwoch zwischen 17 und 20 Uhr, besonders in den ersten zwei Januarwochen. Früher Nachmittag, später Abend und Wochenendvormittage sind ruhiger.
+Wie lange dauert es, bis das Gym zur Gewohnheit wird?
+In einer Studie von Lally et al. (2010) dauerte es im Schnitt 66 Tage, bis ein neues Verhalten automatisch lief, mit grossen Unterschieden zwischen 18 und 254 Tagen. Rechne also eher mit zwei bis drei Monaten als mit drei Wochen.
+Soll ich im Januar gleich ein Jahresabo abschliessen?
+Mach zuerst ein Probetraining und frag nach Laufzeit, Kündigungsfrist und ob du das Abo pausieren kannst. Ein kürzeres Abo kostet pro Monat oft mehr, ist aber die sicherere Wahl, solange du nicht weisst, ob dir das Gym passt.
+Quellen: Oscarsson M et al., PLOS ONE 2020, «A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals» . Lally P et al., European Journal of Social Psychology 2010, «How are habits formed: Modelling habit formation in the real world». WHO Guidelines on Physical Activity and Sedentary Behaviour (2020).
 Hol Butt vom Sofa
 GymButt ist gratis im App Store erhältlich, für iPhone.
 
 ## https://gymbutt.ch/anfaenger/po-training/
 
 Anfänger › Po und Beine
-Po-Übungen im Gym für Anfänger
+Po-Training für Anfänger im Gym
 Ein Po-Plan für den Einstieg. Mit Freihantel-Variante und einer Variante nur an Maschinen.
 Kurz gesagt
 Die besten Po-Übungen für Anfänger sind Hip Thrust, Rumänisches Kreuzheben und Bulgarische Kniebeuge , ergänzt durch Abduktoren und Kickbacks . Trainiere den Po 2 Mal pro Woche mit je 3 Sätzen à 10 bis 15 Wiederholungen und steigere das Gewicht langsam.
-Plan mit Freihanteln
+Po-Workout für Anfänger: Plan mit Freihanteln
 Übung Sätze × Wdh. Pause
 Hip Thrust (Rücken an der Bank) 3 × 10–12 90 s
 Rumänisches Kreuzheben mit Kurzhanteln 3 × 10–12 90 s
@@ -616,8 +702,21 @@ Bulgarische Kniebeuge 2 × 8–10 pro Bein 75 s
 Abduktoren-Maschine 3 × 15 45 s
 Kickbacks am Kabel 2 × 12 pro Bein 45 s
 Glute Bridge (zum Schluss) 2 × 15 45 s
-Plan nur an Maschinen
-Wenn dir der Freihantelbereich noch nicht geheuer ist: Hip-Thrust-Maschine, Beinpresse mit den Füssen weit oben, Kickback-Maschine, Abduktoren, Rückenstrecker und Beinbeuger, je 3 Sätze à 10 bis 15. Die Füsse weit oben auf der Beinpresse verlagern die Arbeit von den Oberschenkeln mehr in den Po.
+Po-Training an Geräten: Plan nur mit Maschinen
+Wenn dir der Freihantelbereich noch nicht geheuer ist, trainierst du den Po an diesen sechs Geräten, je 3 Sätze à 10 bis 15 Wiederholungen:
+Gerät Trainiert vor allem
+Hip-Thrust-Maschine grosser Gesässmuskel
+Beinpresse, Füsse weit oben Po und Oberschenkel
+Kickback-Maschine grosser Gesässmuskel
+Abduktoren-Maschine seitlicher Po
+Rückenstrecker Po und unterer Rücken
+Beinbeuger hintere Oberschenkel
+Die Füsse weit oben auf der Beinpresse verlagern die Arbeit von den Oberschenkeln mehr in den Po.
+Welche Muskeln gehören zum Po?
+Muskel Aufgabe Übungen
+Grosser Gesässmuskel Gluteus maximus streckt die Hüfte und macht den grössten Teil des Pos aus Hip Thrust, Glute Bridge, Kreuzheben, Beinpresse
+Mittlerer und kleiner Gesässmuskel Gluteus medius, minimus spreizen das Bein zur Seite und halten das Becken stabil Abduktoren-Maschine, Bulgarische Kniebeuge, Ausfallschritte
+Ein guter Plan hat darum mindestens eine Übung, bei der du die Hüfte streckst, und eine für den seitlichen Po.
 Hip Thrust richtig ausführen
 Position: Setz dich vor eine Bank, der obere Rücken (unterhalb der Schulterblätter) liegt an der Kante. Die Hantelstange liegt mit Polster in der Hüftfalte.
 Füsse: hüftbreit, so weit vorne, dass die Schienbeine oben senkrecht stehen.
@@ -635,7 +734,19 @@ Für den Po also Füsse hoch, Fussspitzen leicht nach aussen und so tief gehen, 
 Worauf achten?
 Rumänisches Kreuzheben: Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken bleibt gerade.
 Bulgarische Kniebeuge: Oberkörper leicht nach vorn, dann arbeitet der Po mehr.
-Für die übrigen Muskeln passt der Geräte-Plan an einem anderen Tag.
+Abduktoren-Maschine: langsam öffnen, aussen kurz halten, die Gewichte nicht zusammenknallen lassen.
+Kickbacks: das Bein aus der Hüfte nach hinten führen, ohne ins Hohlkreuz zu gehen.
+Po-Trainingsplan fürs Gym: 2 Tage pro Woche
+Tag Training
+Montag Po-Plan (Freihanteln oder Maschinen)
+Mittwoch Geräte-Plan für den ganzen Körper
+Freitag Po-Plan
+übrige Tage Ruhetag oder Spaziergang
+Schaffst du bei einer Übung in allen Sätzen die obere Zahl an Wiederholungen, nimmst du beim nächsten Mal etwas mehr Gewicht. Muskelkater im Po nach dem ersten Training ist normal.
+Wie lange dauert es, bis man etwas sieht?
+Mehr Kraft merkst du oft schon nach wenigen Wochen. Bis du eine Veränderung siehst, dauert es meist zwei bis drei Monate mit regelmässigem Training. Gezielt am Po Fett abbauen geht nicht: Wo der Körper Fett abbaut, lässt sich nicht steuern. Steuern kannst du den Muskel darunter, und der wächst mit Gewicht, das langsam steigt, genug Protein und Schlaf.
+Po-Übungen ohne Geräte für zuhause
+Ohne Gym gehen Glute Bridge, einbeinige Glute Bridge, Ausfallschritte nach hinten, Kniebeugen und Donkey Kicks, je 3 Sätze à 12 bis 15. Ein ganzes Training steht unter Workout zuhause ohne Geräte .
 Mit GymButt
 In GymButt kannst du ein Training nur für Po und Beine generieren lassen, mit Maschinen, Freihanteln oder Körpergewicht. Die Muskelkarte zeigt, welche Muskeln diese Woche dran waren. Gratis fürs iPhone.
 Häufige Fragen
@@ -645,10 +756,16 @@ Wo stelle ich die Füsse auf der Beinpresse für den Po hin?
 Weit oben auf die Platte, etwas breiter als hüftbreit, die Fussspitzen leicht nach aussen. Dann so tief gehen, wie der untere Rücken am Polster bleibt. Füsse weit unten trainieren dagegen mehr die vorderen Oberschenkel.
 Welche Übungen sind am besten für den Po?
 Hip Thrust und Glute Bridge, Rumänisches Kreuzheben, Bulgarische Kniebeuge und Ausfallschritte trainieren den grossen Gesässmuskel. Abduktoren-Maschine und Kickbacks kommen für den seitlichen Po dazu.
+Welche Geräte im Fitnessstudio trainieren den Po?
+Hip-Thrust-Maschine, Beinpresse mit den Füssen weit oben, Kickback-Maschine, Abduktoren-Maschine und Rückenstrecker. Am Kabelzug gehen zusätzlich Kickbacks mit einer Fussschlaufe.
 Wie oft sollte ich den Po trainieren?
 Zwei Mal pro Woche gezielt reicht, mit mindestens einem Ruhetag dazwischen. Den Rest des Körpers trainierst du an den anderen Tagen oder im gleichen Training mit.
+Wie lange dauert es, bis Po-Training wirkt?
+Mehr Kraft merkst du oft schon nach wenigen Wochen. Bis du eine Veränderung siehst, dauert es meist zwei bis drei Monate mit regelmässigem Training und langsam steigendem Gewicht.
 Wird der Po nur mit Po-Training grösser?
 Muskeln wachsen durch Belastung, die langsam steigt, genug Protein und Schlaf. Ein guter Po-Plan hilft, aber nur, wenn du das Gewicht über die Wochen steigerst.
+Kann ich den Po auch zuhause trainieren?
+Ja. Glute Bridge, einbeinige Glute Bridge, Ausfallschritte nach hinten, Kniebeugen und Donkey Kicks gehen ohne Geräte. Wird es zu leicht, hilft ein Rucksack als Gewicht oder ein Fitnessband.
 Hol Butt vom Sofa
 GymButt ist gratis im App Store erhältlich, für iPhone.
 
@@ -1199,7 +1316,7 @@ Glute workout at the gym
 A glute plan to get you started. With a free-weight version and a machine-only version.
 In short
 The best glute exercises for beginners are hip thrusts, Romanian deadlifts and Bulgarian split squats , plus hip abduction and kickbacks . Train your glutes twice a week with 3 sets of 10 to 15 reps each and add weight slowly.
-Plan with free weights
+Beginner glute workout: plan with free weights
 Exercise Sets × reps Rest
 Hip thrust (back against the bench) 3 × 10–12 90 s
 Dumbbell Romanian deadlift 3 × 10–12 90 s
@@ -1207,8 +1324,21 @@ Bulgarian split squat 2 × 8–10 per leg 75 s
 Hip abduction machine 3 × 15 45 s
 Cable kickbacks 2 × 12 per leg 45 s
 Glute bridge (to finish) 2 × 15 45 s
-Machine-only plan
-If the free-weights area still feels intimidating: hip thrust machine, leg press with your feet high on the platform, glute kickback machine, hip abduction, back extension and leg curl, 3 sets of 10 to 15 each. Placing your feet high on the leg press shifts the work from your thighs more into your glutes.
+Glute workout on machines only
+If the free-weights area still feels intimidating, train your glutes on these six machines, 3 sets of 10 to 15 reps each:
+Machine Mainly trains
+Hip thrust machine big glute muscle
+Leg press, feet high glutes and thighs
+Glute kickback machine big glute muscle
+Hip abduction machine side of the glutes
+Back extension glutes and lower back
+Leg curl hamstrings
+Placing your feet high on the leg press shifts the work from your thighs more into your glutes.
+Which muscles make up your glutes?
+Muscle Job Exercises
+Gluteus maximus the big glute muscle extends the hip and makes up most of your glutes hip thrust, glute bridge, deadlift, leg press
+Gluteus medius and minimus side of the glutes move the leg out to the side and keep your pelvis stable hip abduction machine, Bulgarian split squat, lunges
+So a good plan has at least one exercise where you extend your hips and one for the side of your glutes.
 How to do a hip thrust
 Setup: sit in front of a bench with your upper back (just below the shoulder blades) on the edge. The barbell rests with a pad in the crease of your hips.
 Feet: hip-width apart, far enough forward that your shins are vertical at the top.
@@ -1226,7 +1356,19 @@ For glutes, put your feet high, toes slightly out, and go as low as your lower b
 What to watch out for
 Romanian deadlift: knees slightly bent, push your hips back, back stays straight.
 Bulgarian split squat: lean your upper body slightly forward, then your glutes do more of the work.
-For the rest of your muscles, do the machine plan on another day.
+Hip abduction machine: open slowly, hold briefly at the end, don't let the weights slam together.
+Kickbacks: move your leg back from the hip without arching your lower back.
+Glute training plan: 2 days a week
+Day Workout
+Monday Glute plan (free weights or machines)
+Wednesday Machine plan for your whole body
+Friday Glute plan
+Other days Rest day or a walk
+Once you hit the top of the rep range in every set of an exercise, use a bit more weight next time. Sore glutes after your first workout are normal.
+How long until you see results?
+You'll often feel stronger after a few weeks. Visible change usually takes two to three months of regular training. You can't burn fat from your glutes specifically: where your body loses fat isn't something you can control. What you can control is the muscle underneath, and it grows with weight that slowly increases, enough protein and sleep.
+Glute exercises at home without equipment
+Without a gym you can do glute bridges, single-leg glute bridges, reverse lunges, squats and donkey kicks, 3 sets of 12 to 15 each. A full session is in the home workout with no equipment .
 With GymButt
 GymButt can generate a workout just for glutes and legs, with machines, free weights or bodyweight. The muscle map shows which muscles you trained this week. Free for iPhone.
 FAQ
@@ -1236,10 +1378,16 @@ Where should I put my feet on the leg press for glutes?
 High on the platform, a bit wider than hip-width, toes turned slightly out. Then go as low as your lower back stays against the pad. Feet low on the platform train the front of your thighs more.
 What are the best exercises for your glutes?
 Hip thrusts and glute bridges, Romanian deadlifts, Bulgarian split squats and lunges train the big glute muscle. The hip abduction machine and kickbacks add work for the side of your glutes.
+Which gym machines work the glutes?
+The hip thrust machine, the leg press with your feet high on the platform, the glute kickback machine, the hip abduction machine and the back extension. On the cable machine you can also do kickbacks with an ankle strap.
 How often should I train glutes?
 Training them specifically twice a week is enough, with at least one rest day in between. Train the rest of your body on the other days or in the same session.
+How long does it take to see results from glute training?
+You'll often feel stronger after a few weeks. Visible change usually takes two to three months of regular training with slowly increasing weight.
 Will glute training alone make my glutes bigger?
 Muscles grow with a load that slowly increases, enough protein and sleep. A good glute plan helps, but only if you add weight over the weeks.
+Can I train my glutes at home?
+Yes. Glute bridges, single-leg glute bridges, reverse lunges, squats and donkey kicks need no equipment. When it gets too easy, a backpack as weight or a resistance band helps.
 Get Butt off the couch
 GymButt is free on the App Store, for iPhone.
 
@@ -1303,7 +1451,7 @@ How to use gym machines
 Intimidated by the machines? Six machines, what they're for and how to set them up in three seconds.
 In short
 To start with, you need six machines at the gym: leg press, chest press, lat pulldown, row, shoulder press and leg curl. The setup rule: the moving joint lines up with the pivot point , and the handles are level with the muscle you're training . If in doubt, check the sign on the machine or ask for an induction.
-The 6 machines
+The 6 machines at a glance
 Machine How to set it up
 Leg press thighs, glutes Feet shoulder-width apart. Never fully lock your knees at the top, and only go as low as your back stays against the pad.
 Chest press chest, triceps Set the seat so the handles are level with your chest, not your neck.
@@ -1317,6 +1465,38 @@ Leg press for legs and glutes
 Chest press for chest, shoulders and triceps
 Lat pulldown for back and biceps
 Once those feel solid, add the row, shoulder press and leg curl. Free weights and cables can come later. At the start, a machine that guides the movement is the safer choice.
+How to set up each machine: step by step
+The adjustment levers for the seat, backrest and pads are often marked in yellow or another color. Here's what to do on the six machines:
+Leg press setup
+Seat: your back and hips rest fully against the pad. At the start your knees are bent to about a right angle.
+Feet: shoulder-width apart in the middle of the platform, whole sole down. Your knees point the same way as your toes.
+Movement: push the platform away, keep your knees slightly bent at the top, return slowly. If the machine has a safety lever, release it only once you're pushing against the platform.
+Common mistake: going so low that your hips lift off the pad, or letting your knees cave inward.
+Chest press setup
+Seat: high enough that the handles are level with the middle of your chest.
+Back: pull your shoulder blades back and down, back and head against the pad.
+Movement: push the handles forward, keep your elbows slightly bent at the end, return slowly until your hands are next to your chest.
+Common mistake: seat too low. Then the handles are at your neck and your shoulders do the work instead of your chest.
+Lat pulldown setup
+Pad: low enough that your thighs sit firmly underneath and your feet are flat on the floor.
+Grip: a bit wider than shoulder-width, palms facing forward. Grab the bar standing up, then sit down.
+Movement: lean back slightly, pull the bar to your upper chest, elbows travel towards your hips. Return slowly until your arms are almost straight.
+Common mistake: pulling the bar behind your neck or using momentum from your upper body.
+Row machine setup
+Seat: high enough that the pad rests on your chest and you pull the handles towards your lower chest.
+Chest pad: far enough away that you can just reach the handles with straight arms.
+Movement: pull your elbows back close to your body, squeeze your shoulder blades together, return slowly.
+Common mistake: lifting your chest off the pad and leaning back.
+Shoulder press setup
+Seat: high enough that the handles start at shoulder height or just above.
+Back: fully against the pad, feet firmly on the floor, brace your core lightly.
+Movement: press up, keep your elbows slightly bent at the top, return slowly to shoulder height.
+Common mistake: arching your lower back because the weight is too heavy.
+Leg curl setup
+Backrest: set it so the back of your knee is at the edge of the seat and your knee lines up with the pivot point.
+Pads: the lower pad sits just above your heel, the upper pad rests firmly on your thighs just above the knee.
+Movement: pull your heels towards your glutes, hold briefly, return slowly.
+Common mistake: using momentum or lifting your hips off the seat.
 How to use any machine properly
 Adjust first, then the weight: seat height and pads so the moving joint lines up with the pivot point.
 Slow, not swinging: about 2 seconds out, 2 seconds back. The weight shouldn't slam onto the stack.
@@ -1325,10 +1505,31 @@ Breathe steadily: out as you push or pull, in as you return.
 Wipe it down afterwards: almost every gym has a towel or spray ready.
 Setting the weight
 On most machines you put a pin into the weight stack. Start light: the weight is right when you can do 10 to 12 reps and the last two are hard. Note your weight and seat height, so it's quicker next time.
+The numbers: depending on the manufacturer they are kilograms, pounds or just levels. The same number feels different on two machines.
+Small steps: some machines have a lever or an add-on weight at the top of the stack for half steps.
+Plate-loaded machines: here you slide weight plates on. The same amount on both sides, and put them back after your workout.
+What are the machines at the gym called?
+The most important names and what each machine trains:
+Machine Trains
+Leg press thighs, glutes
+Leg extension front of the thighs
+Leg curl (hamstring curl) hamstrings
+Hip abduction (abductor machine) side of the glutes
+Hip adduction (adductor machine) inner thighs
+Calf raise calves
+Back extension (hyperextension) lower back, glutes
+Chest press chest, triceps
+Pec deck (chest fly machine) chest
+Lat pulldown back, biceps
+Seated row upper back
+Shoulder press shoulders
+Ab crunch machine abs
+Cable machine (cable tower) depends on the exercise
+Smith machine a barbell on rails, for squats for example
 The cable machine: one station for almost everything
 On the cable machine (cable tower) you set the pulley high or low and choose a handle. That gives you rows, biceps, triceps, face pulls, kickbacks and abs. Handy when the gym is packed. More under machine taken .
 Training with these machines
-All six machines together make up the workout plan with 6 machines , about 45 minutes for your whole body. The mistakes beginners often make on the machines are in beginner mistakes .
+All six machines together make up the workout plan with 6 machines , about 45 minutes for your whole body. The mistakes beginners often make on the machines are in beginner mistakes . How to shift the leg press more towards your glutes is in the glute workout . Have someone show you the machines on your first visit: an induction is usually part of a trial session .
 With GymButt
 For every machine, GymButt shows a figure with the muscles trained, step-by-step instructions and the common mistakes. In your first workouts the instructions are already expanded, and the app remembers your weight. Free for iPhone.
 FAQ
@@ -1338,6 +1539,12 @@ How do I set up a gym machine correctly?
 Almost always: the joint that moves lines up with the machine's pivot point, and the handles are level with the muscle you're training. On the chest press the handles are at chest height, on the leg curl your knee sits on the colored pivot.
 Which gym machines are best for beginners?
 Leg press, chest press, lat pulldown, chest-supported row, shoulder press and leg curl. Almost every gym has them, they guide the movement and together they cover your whole body.
+How high should the seat be?
+High enough that the handles are level with the muscle you're training: mid-chest on the chest press, at or just above shoulder height on the shoulder press. On leg machines your knee lines up with the pivot point. Remember the number on the seat, so it's quicker next time.
+What do the numbers on the weight stack mean?
+Depending on the manufacturer they are kilograms, pounds or just levels. Because every machine has different leverage, the same number feels different on two machines. So only compare numbers on the same machine.
+What are the leg machines at the gym called?
+Leg press, leg extension, leg curl, hip abduction and hip adduction machine, and calf raise. For glutes and lower back there's also the back extension.
 What if I don't understand a machine?
 Look at the sign on the machine, it usually shows the movement. Or ask the staff: most gyms include an induction to the machines. Nobody expects you to know everything already.
 Get Butt off the couch
@@ -1577,6 +1784,24 @@ Week Workouts Goal
 3 3 One more workout. This is where most people quit, not you.
 4 3 Routine. The gym is your gym now.
 For a plan, try the machine plan at the gym or the no-equipment workout at home.
+Word your resolution the right way
+A resolution is more likely to last when it says what you will do, not what you will stop doing. In a study with more than 1,000 participants, 59 percent of those who set out to start something new said after one year that they had stuck with it. Among those who wanted to avoid or give up something, it was 47 percent.
+Vague Better
+“Exercise more” “Gym on Monday and Thursday at 6pm”
+“Lose weight” “Ten workouts by the end of January”
+“Stop being lazy” “Straight to the gym after work, bag packed the night before”
+“Get fit” “In four weeks I know my six machines by heart”
+Your first week at the gym: what to actually do
+Before your first workout: pack your bag and put two fixed sessions in your calendar.
+Workout 1: use the induction or a trial session and have someone show you the six most important machines . Light weight, two sets per machine are enough.
+Workout 2: same machines, same order. Write down your weight and seat height.
+In between: at least one rest day. Sore muscles on day two are normal.
+How your first visit goes and what to pack is in first time at the gym .
+The gym is packed in January: how to get through anyway
+Different times: it's usually busiest Monday to Wednesday between 5pm and 8pm. Early afternoon, late evening and weekend mornings are quieter.
+Machine taken: do the next machine in your plan and come back later. Swaps are listed in machine taken .
+Short on time: on busy days the 30-minute workout is enough.
+Nobody is watching you: lots of people are new in January, and most are busy with themselves.
 5 rules that actually help
 Fixed days: “Monday and Thursday after work” instead of “when I have time”.
 Small goals: count workouts, not kilos on the scale.
@@ -1584,6 +1809,8 @@ Rest days are part of it: muscles grow while you rest. A rest day is not a misse
 Don't go alone: with a friend or a group who can see whether you've trained, you're more likely to go.
 After a break, just carry on: missed a week? Next week, two workouts again, no catching up.
 More in 8 tips for sticking with it and streaks with rest days .
+If you miss a week in February
+It happens to almost everyone and it isn't failure. In a study on habit formation (Lally et al., 2010), a single missed day did not disrupt the habit. Get back in with two workouts, use a bit less weight than last time and don't try to catch up. After a longer break, see getting back into the gym .
 With GymButt
 In GymButt every workout counts towards your streak, and rest days and freezes protect it. In Butties groups you see who trained this week, with no leaderboard. From 26 December to 31 January the app runs Fresh Start 2027 : four weeks with two to three workouts a week, and Butt gets its own headband. Free for iPhone.
 FAQ
@@ -1591,8 +1818,15 @@ Why do fitness resolutions fail so often?
 Usually because the start is too big: five workouts a week, a strict diet and no plan. After two to three weeks the motivation is gone and one missed week feels like failure. Small, fixed goals last longer.
 How often should I work out in January?
 Start with 2 workouts a week for the first two weeks, then go up to 3. That way you've done ten workouts after four weeks without overdoing it.
+Are 2 workouts a week enough?
+Yes. The WHO recommends that adults do muscle-strengthening activities for all major muscle groups on at least two days a week. Two fixed workouts you actually do beat five planned ones.
 When is the gym busiest in January?
 Usually Monday to Wednesday between 5pm and 8pm, especially in the first two weeks of January. Early afternoon, late evening and weekend mornings are quieter.
+How long until going to the gym becomes a habit?
+In a study by Lally et al. (2010) it took 66 days on average for a new behaviour to become automatic, with a wide range from 18 to 254 days. So expect two to three months rather than three weeks.
+Should I sign up for a full year in January?
+Do a trial session first and ask about the contract length, the notice period and whether you can pause the membership. A shorter contract often costs more per month, but it's the safer choice while you don't know whether the gym suits you.
+Sources: Oscarsson M et al., PLOS ONE 2020, "A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals" . Lally P et al., European Journal of Social Psychology 2010, "How are habits formed: Modelling habit formation in the real world". WHO Guidelines on Physical Activity and Sedentary Behaviour (2020).
 Get Butt off the couch
 GymButt is free on the App Store, for iPhone.
 
@@ -1701,21 +1935,21 @@ GymButt is free on the App Store, for iPhone.
 
 ## https://gymbutt.ch/en/compare/
 
-GymButt vs. Strong vs. Hevy
-Three gym apps, three ideas. Which one fits you?
+GymButt vs. Strong, Hevy and GymPsycho
+Four gym apps, four ideas. Which one fits you?
 In short
-Strong is a minimal workout log, Hevy a tracker with a social feed. GymButt is for people who need motivation: an avatar gets new items with every workout, friends train in small groups without a leaderboard, and your data stays on your iPhone without an account.
+Strong is a minimal workout log, Hevy a tracker with a social feed, GymPsycho a tracker built for muscle growth. GymButt is for people who need motivation: an avatar gets new items with every workout, friends train in small groups without a leaderboard, and your data stays on your iPhone without an account.
 At a glance
-GymButt Strong Hevy
-Sets, weights, reps Yes Yes Yes
-Platform iPhone iPhone, Android iPhone, Android
-Avatar with items and levels Yes No No
-Social Groups of up to 6, no leaderboard – Feed with followers
-Recipes and protein target Yes No No
-Personal AI plan CoachButt (in Pro) – –
-Use without an account Yes – –
-Import from the other apps Strong and Hevy – –
-Details about Strong and Hevy to the best of our knowledge, as of November 2026. "–" means not checked or not the app's focus.
+GymButt Strong Hevy GymPsycho
+Sets, weights, reps Yes Yes Yes Yes
+Platform iPhone iPhone, Android iPhone, Android iPhone, Android
+Avatar with items and levels Yes No No No, but ranks in 6 levels
+Social Groups of up to 6, no leaderboard – Feed with followers None, by design
+Recipes and protein target Yes No No –
+Personal AI plan CoachButt (in Pro) – – Plan generator (free)
+Use without an account Yes – – Yes
+Import from the other apps Strong and Hevy – – Hevy, Strong and others
+Details about Strong and Hevy to the best of our knowledge, as of November 2026. Details about GymPsycho according to its developer's website, as of 28 December 2026. "–" means not checked or not the app's focus.
 When GymButt fits
 When you're new to the gym or starting over. GymButt first asks how much experience you have and whether you train at the gym, at home with dumbbells or with no equipment. Then you get a ready-made first plan; for beginners it uses machines that guide the movement. In your first workouts, the how-to is open for every exercise and GymButt helps you pick a starting weight. After that, the app suggests when to go up.
 The hardest part at the start is sticking with it. That's why every workout earns XP and new items for Butt, rest days and freezes protect your streak, and the muscle map shows what fell short this week. If you train with friends, Butties shows who has already been, without comparing yourself to strangers. And if you already know what you're doing, just bring your own plan.
@@ -1723,11 +1957,15 @@ When Strong fits
 When you want a quick, no-frills log and don't need extras.
 When Hevy fits
 When you want to share your workouts publicly and follow others.
+When GymPsycho fits
+When muscle growth is your main goal and you already have experience. GymPsycho counts your weekly sets per muscle, compares them with training volume targets and detects plateaus, partly in its Pro subscription. Like GymButt, it works without an account and keeps your data on your device. It's available for iPhone and Android, including Apple Watch and Wear OS. It has no social features, by design.
 Switch without losing data
 Export your workouts from Strong or Hevy as a CSV file and open it in GymButt under Settings › Import. GymButt calculates your records and weight suggestions from the imported history.
 Questions about the comparison
 What's the difference between GymButt, Strong and Hevy?
 All three log strength training with sets, weights and reps. Strong is minimal and focused on logging, Hevy has a social feed with followers. GymButt focuses on motivation: an avatar gets new items with every workout, friends train in small groups without a leaderboard, and there are recipes with a protein target.
+What's the difference between GymButt and GymPsycho?
+Both work without an account and store your workouts on your device. GymPsycho is aimed at experienced lifters who steer muscle growth by training volume per muscle, and it runs on iPhone and Android. GymButt is aimed at beginners and anyone who struggles to stick with it: with an avatar, a streak with rest days, small groups and recipes, on iPhone only.
 Can I switch from Strong or Hevy to GymButt?
 Yes. GymButt imports the CSV export files from Strong and Hevy. Your workouts show up in the history and count toward records and weight suggestions.
 Which gym app is best for beginners?

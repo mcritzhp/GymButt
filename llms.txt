@@ -19,7 +19,7 @@ Key facts:
 - [Home](https://gymbutt.ch/en/): overview of the app
 - [Features](https://gymbutt.ch/en/features/): full feature list, free vs. Pro
 - [FAQ](https://gymbutt.ch/en/faq/): price, account, privacy, Android, import, Butties
-- [GymButt vs. Strong vs. Hevy](https://gymbutt.ch/en/compare/): comparison of gym apps
+- [GymButt vs. Strong, Hevy and GymPsycho](https://gymbutt.ch/en/compare/): comparison of gym apps
 
 ## Official images
 
@@ -71,7 +71,7 @@ A section with workout plans and tips for gym beginners. All plans are available
 - [Start](https://gymbutt.ch/)
 - [Funktionen](https://gymbutt.ch/funktionen/)
 - [Häufige Fragen](https://gymbutt.ch/faq/)
-- [Vergleich GymButt, Strong, Hevy](https://gymbutt.ch/vergleich/)
+- [Vergleich GymButt, Strong, Hevy, GymPsycho](https://gymbutt.ch/vergleich/)
 - [Trainingsplan für Anfänger](https://gymbutt.ch/ratgeber/trainingsplan-anfaenger/)
 - [Protein pro Tag](https://gymbutt.ch/ratgeber/protein-pro-tag/)
 - [Im Gym dranbleiben](https://gymbutt.ch/ratgeber/gym-motivation/)
