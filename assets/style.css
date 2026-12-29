@@ -183,6 +183,18 @@ a.link-card:hover { transform: rotate(-1.5deg); }
   .band.page-head { padding: 32px 0 40px; }
   th, td { padding: 10px 12px; font-size: 15px; }
 }
+/* Tabellen mit class="stack": auf dem Handy ein Block pro Zeile, die Spaltennamen stehen als data-label vor jedem Wert (setzt build.py). */
+@media (max-width: 640px) {
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; }
+  table.stack tr { padding: 16px 16px 14px; border-bottom: 1px solid var(--sand); }
+  table.stack tbody tr:last-child { border-bottom: 0; }
+  table.stack td { padding: 0; border: 0; font-size: 16px; }
+  table.stack td:first-child { font-weight: 700; font-size: 17px; margin-bottom: 8px; }
+  table.stack td[data-label] { display: grid; grid-template-columns: 100px 1fr; column-gap: 12px; padding: 3px 0; }
+  table.stack td[data-label]::before { content: attr(data-label); color: var(--muted); }
+  table.stack td[data-label]:nth-child(2)::before { color: var(--ink); font-weight: 700; }
+}
 
 /* Presse */
 .press-icon { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
